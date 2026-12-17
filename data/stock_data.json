@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17 01:27:36",
-  "quote_updated_at": "2026-12-17 01:27:36",
-  "market_as_of": "2026-12-16",
-  "fundamental_updated_at": "2026-12-17T01:27:44+08:00",
-  "fundamental_checked_at": "2026-12-17T01:27:44+08:00",
-  "fundamental_as_of": "2026-12-16",
+  "updated_at": "2026-12-17 21:36:32",
+  "quote_updated_at": "2026-12-17 21:36:32",
+  "market_as_of": "2026-12-17",
+  "fundamental_updated_at": "2026-12-17T21:36:42+08:00",
+  "fundamental_checked_at": "2026-12-17T21:36:42+08:00",
+  "fundamental_as_of": "2026-12-17",
   "fundamental_source": "TWSE OpenAPI fundamentals + MOPS event-calendar reference",
   "fundamental_status": {
     "status": "ok",
-    "updated_at": "2026-12-16 17:27:44",
-    "as_of": "2026-12-16",
+    "updated_at": "2026-12-17 13:36:42",
+    "as_of": "2026-12-17",
     "source": "TWSE OpenAPI fundamentals + MOPS event-calendar reference",
     "sources": {
       "monthly_revenue": {
         "status": "ok",
         "endpoint": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-        "row_count": 1082,
+        "row_count": 1089,
         "matched_stocks": 11,
         "expected_stocks": 11,
-        "checked_at": "2026-12-16T17:27:45+00:00",
-        "published_at": "2026-12-15"
+        "checked_at": "2026-12-17T13:36:44+00:00",
+        "published_at": "2026-12-16"
       },
       "operating_analysis": {
         "status": "ok",
@@ -27,8 +27,8 @@
         "row_count": 1058,
         "matched_stocks": 11,
         "expected_stocks": 11,
-        "checked_at": "2026-12-16T17:27:46+00:00",
-        "published_at": "2026-12-16"
+        "checked_at": "2026-12-17T13:36:46+00:00",
+        "published_at": "2026-12-17"
       },
       "income_statement": {
         "status": "ok",
@@ -36,8 +36,8 @@
         "row_count": 1053,
         "matched_stocks": 11,
         "expected_stocks": 11,
-        "checked_at": "2026-12-16T17:27:48+00:00",
-        "published_at": "2026-12-16"
+        "checked_at": "2026-12-17T13:36:47+00:00",
+        "published_at": "2026-12-17"
       },
       "balance_sheet": {
         "status": "ok",
@@ -45,14 +45,14 @@
         "row_count": 1053,
         "matched_stocks": 11,
         "expected_stocks": 11,
-        "checked_at": "2026-12-16T17:27:50+00:00",
-        "published_at": "2026-12-16"
+        "checked_at": "2026-12-17T13:36:49+00:00",
+        "published_at": "2026-12-17"
       }
     }
   },
-  "institutional_as_of": "2026-12-16",
+  "institutional_as_of": "2026-12-17",
   "research_updated_at": "2026-09-23",
-  "cache_version": "20261217-0127-dashboard-r6",
+  "cache_version": "20261217-2136-dashboard-r6",
   "data_source": "Shioaji Snapshot (primary) + TWSE MIS cross-check",
   "market": "台湾股票市场 (TWSE)",
   "trading_hours": "09:00 - 13:30 (TPE time)",
@@ -340,22 +340,22 @@
     "shioaji": {
       "status": "ok",
       "quote_count": 11,
-      "retrieved_at": "2026-12-17T01:27:34+08:00",
+      "retrieved_at": "2026-12-17T21:36:31+08:00",
       "quote_mode": "snapshot"
     },
     "twse_mis": {
       "status": "ok",
       "quote_count": 11,
-      "retrieved_at": "2026-12-17T01:27:36+08:00",
+      "retrieved_at": "2026-12-17T21:36:32+08:00",
       "market_time": "13:30:00"
     },
     "selected_quote_source": "Shioaji Snapshot (primary) + TWSE MIS cross-check",
     "twse_t86_flow": {
       "status": "ok",
-      "date": "2026-12-16",
-      "retrieved_at": "2026-12-16T17:27:38",
+      "date": "2026-12-17",
+      "retrieved_at": "2026-12-17T13:36:34",
       "flow_count": 11,
-      "as_of": "2026-12-16"
+      "as_of": "2026-12-17"
     }
   },
   "stocks": [
@@ -386,24 +386,24 @@
         "reason": "獲利與先進製程卡位仍是名單最強，但本週 20 日報酬接近零、估值仍有溢價，因此綜合分低於長期卡位分，定位為核心持有而非追價。",
         "next_week_watch": "Q2 法說展望、先進封裝／2nm 需求與外資買超是否延續。"
       },
-      "open_price": 1980.0,
-      "high_price": 2025.0,
-      "low_price": 1960.0,
-      "last_price": 2020.0,
-      "prev_close": 2000.0,
-      "change": 20.0,
-      "change_pct": 1.0,
-      "volume": 36145,
+      "open_price": 2080.0,
+      "high_price": 2105.0,
+      "low_price": 2060.0,
+      "last_price": 2090.0,
+      "prev_close": 2020.0,
+      "change": 70.0,
+      "change_pct": 3.47,
+      "volume": 30676,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "66.79% (2026Q3)",
       "net_margin": "52.40% (2026Q3)",
       "roe": "38.9% (年初累計年化, 2026Q3)",
       "eps_single": "27.25 元 (2026Q2 單季；TSMC 官方財報)",
       "earnings_date": "2026-10-15 (26Q3 法說會已舉行)；下一次財報/法說會日期待公司公告 | 每月 10 日发布营收",
       "event_status": "historical",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 561,907 百萬元；月增 -4.26%；年增 +63.53%",
       "latest_quarter": {
@@ -433,7 +433,7 @@
           "eps": "78.75 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$2,020.00，日變動 +1.00%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$2,090.00，日變動 +3.47%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI/HPC 晶片需求、先進製程與先進封裝滲透。反向：半導體景氣與客戶資本支出週期、海外廠成本與毛利稀釋、匯率及高資本支出。",
       "risk_factors": [
@@ -471,17 +471,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-3230 张",
-        "trust_net": "+493 张",
-        "dealer_net": "+2623 张",
-        "total_net": "-114 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 投信内资买超 (+493 张) 逢低承接，外资高档调节 (-3,230 张)。"
+        "foreign_net": "-838 张",
+        "trust_net": "+480 张",
+        "dealer_net": "+782 张",
+        "total_net": "+425 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+480 张) 逢低承接，外资高档调节 (-838 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净卖超 114 张 (占量 0.3%)",
+        "large_order_ratio": "法人净买超 425 张 (占量 1.4%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净卖出 (-114 张)，散户承接，筹码短期发散。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+425 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "+1.8% (处于健康均线排列)",
@@ -493,42 +493,49 @@
       "take_profit": "2,750 - 2,900 元",
       "target_price": "3,200 - 3,500 元",
       "stop_loss": "1,980 元",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "台積電買進、輝達先別追！外媒曝2027投資攻略 示警「這檔」要避開 - 自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WUzFjT0hSSHIzQmJGSE5MN1lxWm9HY3JsOFhMZzVQZ3ZoWHpwdVI2VG1nNUV5LUdEa25RWnVYM1c4OXVjNmFuRHczeDgtaUZHQU9ieHdieFk?oc=5",
-          "published_at": "2026-12-16T18:11+08:00",
-          "source": "Google 新聞 / 自由時報"
+          "title": "台積電3年後預估股價曝！外媒分析「3情境」恐迎最慘結局 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcG5FcVUxd1R5R0xkRElaZG1sOEN3SFJxVUttVlpsOVpfM3VvdUl1dUZSVllsc19CMEtsU1o4U1V4TDZscmY5RVR5akx2cVhnd0dXc092cHd1VWFOdGZCeERYdmJPbFJUT1E1b0lQLUZpNDh3Nnd6bDFSRjJ6X0FiQ0pOOVh5QXQ1S01NVnRsb0dxWmlVNWJBYWZyUzh0TWIxTTZFZFY1c0N4amVLekpvYkhRZm5WYk5TbExqNFBLcTdWSEU4WjZLRlZHNW1JLVBUOU5ZaVJ1YWJaVXJCRjdOZXdON1QtUWxzLUd3UjlpUnBSMkxKWDNUaHVZVkhTVlRQbW1wRlFxUkRCbEhtRE1WLXpqMHJyQ25JTUx3cVRfbXJLeXVDZGR4Y0pMTFZxUTFKUVVuV3YtTFhNTklDOVdlUG13TVllRUpkRjZzWHlYTE5Ed2lPcjd4YnNFVHlGWW1XcUE?oc=5",
+          "published_at": "2026-12-17T19:12+08:00",
+          "source": "Google 新聞 / Yahoo新聞"
         },
         {
-          "title": "台積電買進、輝達先別追！外媒曝2027投資攻略 示警「這檔」要避開 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IVXpDM2dTX1VURzQ1eU90MHozaWRIM3doOXNxdVZhazNzaUJYQjE4alI1SjRMNUY3cGxvWXZBeFN2YlFzY3BjSmZMV0VMLTNOd2FZTXB6LTBxVWtvMVcw0gFkQVVfeXFMTzNkRVMzWVZacmxsZ0RVUFJIcG9yOE5ISk9MXzhYMWVjcXhENVhGTXlQaFhnTnIxWGQ0SndxWF9tdndWU19lalF0Q0tpR0ZxLXVRTGZSbUptWnVaVVpZUTFSX19GUQ?oc=5",
-          "published_at": "2026-12-16T18:09+08:00",
+          "title": "緯來推運動創作者品牌 APP升級活動抽台積電股票1張 - 中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RYTI4S3pUYWlRc1JKT0NTQ2lQeXF6S0NTZC01QUhIVEdQX2hWYkk2aVlCQ3ZaU0NfLUpyRkEyZkFrVU9jLUpGdGZ4Y2RhS2pTeFBtTHhGRE1CMnVvS2Mw?oc=5",
+          "published_at": "2026-12-17T18:48+08:00",
+          "source": "Google 新聞 / 中央社 CNA"
+        },
+        {
+          "title": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LU29VTW5rMDFFRk53aHpPOVJOTERHOVFlRG5XMkE2NUVVQ1JleExXREd6THY3MEYxWjNZR1NObGRVU0V2bW1tSWtqVmdCRlVSYU1PUTRibGU5UG83ZG1v0gFkQVVfeXFMTUZ5aE9qYWtIMlU0S2dBOXllNzlGMFkteDRrTXp1cEI0SVhuUGNJTUg0cTVUbnc3T0ZoQWVfQ0pTTTJRZGtuU1g4MHRER3VCUHp5akJFY05NbC1MRlVlOGFzTFFheA?oc=5",
+          "published_at": "2026-12-17T18:34+08:00",
           "source": "Google 新聞 / 自由財經"
         },
         {
-          "title": "《證交所》今日單一證券鉅額成交股票：台積電、凱基金、玉山金 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFBjV2pNMVJzcGh0X2plTWhrT1NaamNBc1NLd2EtR21ROWJqSXNYeVZWNzFXOExEM25YNWhLUG9FRERPZDh4X3hCY2dEMDBvSHl0bGYwTGhFTWliNWZwMDBYTFpfakZmQnN2cUFmYXBCUGZCeWY2YXRjM0RLMU9UQTZ1ZU82cjV6?oc=5",
-          "published_at": "2026-12-16T17:22+08:00",
-          "source": "Google 新聞 / 富聯網"
+          "title": "緯來體育APP全新升級 祭出500萬元夢想好禮！頭獎「台積電股票」1張 - Yahoo運動",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOa2k3NTl0WWg3TUthbUc2bVBtbGI3d1JGYVdOVTZ6RWpEVkxSMktkOVRHdlZFMWRqN1VwMHVIQTl2cTQ0WExDQUJFUEJsVkhYc1NycnhTZGRkRC1VamljekJxd3VYNWJCbW1NODBSOEtYX2R2Skw3ZzhMY01lMTZZRVpUanlyZXE0YTFnNkNaNTNxbXh5b1A2LXlnMl9DVkZYYmJfRkFuM2tEbG5Kc1h0RmhQTlhNbkhVWDZlZHdheVVxbHlyOWtnUWNpZmhqNllrN1NVbkVaTGp4aDY2Z1B1UFVfaF9adi1ac2lLMjBGNXdZamtBOWVUS0RvOXJNSkdDTzRoS00zVzhneFgwU1VFb1Njcjk5Snl5OXo5ZlRvamVVQVcxSGQ4ajE2eFI1RHdhZHNudXZqaDljYUhlTGU1VGJmZDhaNTJQRFU0Y1dCU184QzhiRHdWY3lvdlgyTERPTXZGX29MeGVQc3d1X1Z2djdhbzRIM3lFeVd4OGJ5Qkk0NGxSOTBlZTl4QQ?oc=5",
+          "published_at": "2026-12-17T18:24+08:00",
+          "source": "Google 新聞 / Yahoo運動"
         },
         {
-          "title": "台銀護盤台積電慘賠104億竟是烏龍！周代運揭散戶「5大賠錢盲區」 這種買超訊號別再信 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPeWpzcl9SZE1JMzhleVBUYzBuS2dxSC14WkMyUGpWc185TUhUSDVRcWJCckFPOEt1azAzY2I3UUU3RHg0TW85Tjg1X185SXZMUEJDbmhDNUp1Wm0xSjVnUEQzZjJpOFRLUGp6dzl3aVI4aVZYUUY4YXptZnBMV1lYSlVJYVpGNWl4TlVwaWNiM0VFMk15OUhYaVo3bXItTDROX1NleDdBcGE3ZW93T0NTd2RQQVlOX0dIdEZOaWtyV0FvaXdHalpRNktkbzZmenNUVjdOaGgxLTVKa1h4eDZXWEhPdW5vYUtULXdsbWJta1lETjc3Mlc1U2o1eUI3Ml9fWlZVbXlUcXRHeXN1SlFJdkx5WXhhQkZHZmFfaF9NOGtpLTVVMDgyR3hCNWJzRzBDWEkzXzVnN09XTG1WY2JoNXhqXzBVYWszdGg2SzJRdTBHSGtuWVFEZVYxc2tBZnhQNWJpaG15YUJMWWNNS1E1ZzdEVm1RRkZHNHZfSW9TTlBkRUlnc2ZpTUhoM19TM210Y1pMSFJJVjItc2JIdWVnSHZaQUdWcG9WdFp6SXpXQmpXUDdFLVY0djV2MWc3UEVmcGVWdURrTTBrU25GM0djc21JNkkwQlRLV0liQ3RQc09oSlVTWDllSFBURDhLQU91b1BtMHpUUGJtanRt?oc=5",
-          "published_at": "2026-12-16T12:31+08:00",
+          "title": "政府救台股再出招！處置股大減6成 台積電「關禁閉」機率降9成 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNWmN1b1RPeTVVWVhjbXJ6TEE4LWRkR29NcTIySGdrTklrSkZqOURXU2pGeVdzUFVtTXZDNEVuZXhlcFVreGxjSDJuYXhqZ0JTbVdwRlpWTGRyeWNXOS1OYmg1ZHljVTRkSjR4SkUxR1JOM0dpRnlGUFlpMWN4OEV6T2ZwYU9YZmFMNXN6MENQNk5hLUtNYlVZR0RmNUpseWM3enItanVNR3E2c1BHZXpjZzB5NGxDMmR2cHV3SlNHSmhzNnp1WjdEYno2ZnFubm9ReWQ1NGN1alJsamdNUmJkTFRVeUhoYi1IcjFNaVZFSTdkSzFRUVBldUxvVGFwZUVGZ3BoM3lfMjF4aHdpb3ltVWVGaDdQdDNSV0E2UUdjT1VfMEdkRjc4MGw0YWVJNzliTXJFMFZRd1JOS1UxdWQxanZab0xxQ3NkOWxUUExsdkNyZ19fNkVYaW1jalVnTEpLYzNqZXk0VnZPTFVFWnhvTi11ZV80QnFNVjRjVFJxSVl1WlUtY2xLSVR3QTVLd1lNUTNjb3BXSUhLUlExdG0xOTUzMA?oc=5",
+          "published_at": "2026-12-17T17:43+08:00",
           "source": "Google 新聞 / Yahoo股市"
-        },
-        {
-          "title": "台股大跌原因不是外資害的？殺千點破35K、台積電失守2000不妙…是溫水煮青蛙籌碼洗一洗？如何不傷本再求翻本 - 今周刊",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi1xcUZyRUxkRTcyRWRhMlJJT0Z5OGp4TGt3N0lmN25GV3dYZDF3ZjRaV3lydjNmNlh2VzlWSlp4dDM1UTNzUUVxOUE2VlhMWWxHWGZMOUhiT2lYSUs1VEpxdlh4WnRhX1hpbk5kUjNkNEJxMXJnTHNMRm4wMlpkcw?oc=5",
-          "published_at": "2026-12-16T10:00+08:00",
-          "source": "Google 新聞 / 今周刊"
         }
       ],
       "official_announcements": [
+        {
+          "title": "本公司代重要子公司TSMC Arizona Corporation 公告股東常會重要決議",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "台積公司2026年11月營收報告",
           "published_at": "2026-12-10",
@@ -553,13 +560,6 @@
         {
           "title": "本公司受邀參加機構投資人說明會",
           "published_at": "2026-11-24",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "代子公司Emerging Fund, L.P.公告投資Element Labs Ltd.",
-          "published_at": "2026-11-20",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "category": "company_disclosure"
@@ -593,24 +593,24 @@
         "reason": "獲利、伺服器導軌卡位與行情都強，但 20 日及 60 日漲幅過大、股價遠離均線，估值與回撤風險抵銷部分優勢。",
         "next_week_watch": "量價是否背離、法人成交是否轉為連續賣超，以及新產能對 EPS 的實際貢獻。"
       },
-      "open_price": 5555.0,
-      "high_price": 5650.0,
-      "low_price": 5135.0,
-      "last_price": 5650.0,
-      "prev_close": 5540.0,
-      "change": 110.0,
-      "change_pct": 1.99,
-      "volume": 769,
+      "open_price": 6135.0,
+      "high_price": 6215.0,
+      "low_price": 5960.0,
+      "last_price": 5990.0,
+      "prev_close": 5650.0,
+      "change": 340.0,
+      "change_pct": 6.02,
+      "volume": 530,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "86.25% (2026Q3)",
       "net_margin": "66.25% (2026Q3)",
       "roe": "65.3% (年初累計年化, 2026Q3)",
       "eps_single": "74.38 元 (2026Q2 單季；公司法說資料)",
       "earnings_date": "2026-11-06 (26Q3 財報已舉行)；下一次財報/法說會日期待公司公告 | 每月 10 日发布营收",
       "event_status": "historical",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 4,556 百萬元；月增 -0.12%；年增 +174.58%",
       "latest_quarter": {
@@ -640,7 +640,7 @@
           "eps": "233.75 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$5,650.00，日變動 +1.99%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$5,990.00，日變動 +6.02%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI 伺服器及資料中心機櫃擴建、機櫃設計複雜度提高。反向：大型客戶集中、客戶平台切換、擴產與新廠爬坡、伺服器資本支出週期及家具五金景氣。",
       "risk_factors": [
@@ -678,17 +678,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "+172 张",
-        "trust_net": "-31 张",
-        "dealer_net": "+6 张",
-        "total_net": "+148 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资主力大幅回流 (+172 张)，投信阶段获利减仓 (-31 张)。"
+        "foreign_net": "-128 张",
+        "trust_net": "+32 张",
+        "dealer_net": "+14 张",
+        "total_net": "-80 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+32 张) 逢低承接，外资高档调节 (-128 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 148 张 (占量 19.2%)",
+        "large_order_ratio": "法人净卖超 80 张 (占量 15.1%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+148 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净卖出 (-80 张)，散户承接，筹码短期发散。"
       },
       "price_analytics": {
         "ma20_bias": "+3.2%",
@@ -700,14 +700,14 @@
       "take_profit": "14,500 - 15,500 元",
       "target_price": "17,000 - 17,500 元",
       "stop_loss": "9,200 元",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "川湖（2059）急跌後短線怎麼走－熱門話題｜股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SWDFELWpfdEd5LXdCLVdjalptSEJtdGEyMWtCcVZfWVZlSG9BYkhNVUxXWVdPcGhuclhCVkRZRzZKaWd0ZXNOWnZPZzFKN3lPZl9mckxLOFFMOFR3U3ItTENyWjlrdFhTd3hB?oc=5",
-          "published_at": "2026-12-15T16:15+08:00",
+          "title": "2059 川湖- 不勝噓唏- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UU1MxU1c5Skx2NTU3VlZBenFTYWtBeE13WVRMOWk4SWNKZHkzalZQT3hlWjRhcVhRR0ZzNGg1c2pBR1RCRUZMYi00T1JETUhVTko2ang5cjE?oc=5",
+          "published_at": "2026-12-12T08:37+08:00",
           "source": "Google 新聞 / CMoney"
         },
         {
@@ -772,24 +772,24 @@
         "reason": "高階 CCL 卡位與中期報酬仍正面，但本週回落且法人單日淨賣超，短線籌碼不支持追價，維持回檔研究。",
         "next_week_watch": "M8／M9 訂單、毛利率是否維持，以及法人賣超是否收斂。"
       },
-      "open_price": 3550.0,
-      "high_price": 3800.0,
-      "low_price": 3265.0,
-      "last_price": 3775.0,
-      "prev_close": 3550.0,
-      "change": 225.0,
-      "change_pct": 6.34,
-      "volume": 5797,
+      "open_price": 4040.0,
+      "high_price": 4095.0,
+      "low_price": 3955.0,
+      "last_price": 4010.0,
+      "prev_close": 3775.0,
+      "change": 235.0,
+      "change_pct": 6.23,
+      "volume": 4060,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "34.47% (2026Q3)",
       "net_margin": "21.04% (2026Q3)",
       "roe": "53.9% (年初累計年化, 2026Q3)",
       "eps_single": "27.55 元 (2026Q2 單季；公司季度財報)",
       "earnings_date": "2026-10-29 (26Q3 財報已舉行)；下一次財報/法說會日期待公司公告 | 每月 10 日发布营收",
       "event_status": "historical",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 26,512 百萬元；月增 +8.33%；年增 +226.14%",
       "latest_quarter": {
@@ -819,7 +819,7 @@
           "eps": "82.92 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$3,775.00，日變動 +6.34%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$4,010.00，日變動 +6.23%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI 伺服器、交換器速率升級及高速材料規格提升。反向：銅箔、樹脂等原料成本、客戶認證週期、擴產折舊、匯率及 PCB/網通景氣回落。",
       "risk_factors": [
@@ -857,17 +857,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-468 张",
-        "trust_net": "-41 张",
-        "dealer_net": "+132 张",
-        "total_net": "-376 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资与投信偏空调节 (-376 张)，机构筹码阶段获利了结。"
+        "foreign_net": "-571 张",
+        "trust_net": "+186 张",
+        "dealer_net": "+85 张",
+        "total_net": "-299 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+186 张) 逢低承接，外资高档调节 (-571 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净卖超 376 张 (占量 6.5%)",
+        "large_order_ratio": "法人净卖超 299 张 (占量 7.4%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净卖出 (-376 张)，散户承接，筹码短期发散。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净卖出 (-299 张)，散户承接，筹码短期发散。"
       },
       "price_analytics": {
         "ma20_bias": "+4.5% (多头强劲攻势)",
@@ -879,10 +879,16 @@
       "take_profit": "4,900 - 5,200 元",
       "target_price": "5,600 - 5,900 元",
       "stop_loss": "3,450 元",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
+        {
+          "title": "台光電 | 2383.TW 股價走勢與即時報價 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TLTBIQlgwOVQzaW8zNUJtY1JYZnI0T21Fb2d6dk50bk4taHBhV2FjUUg1WGpndUh0VkN5clZtaW4taTJVZEhPSUx4UVlZRU1WRVMxbg?oc=5",
+          "published_at": "2026-12-17T02:35+08:00",
+          "source": "Google 新聞 / BigGo 財經"
+        },
         {
           "title": "2383 台光電- 敵人城門開始鬆動！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DajJ0VFlqU04wTmk0LUlJeElsZXhGYmhzMnRvY0FDUUNWNkc5YVZIMkJDQ2ZHRzk4cVR5OVFGb1JTbHRJX1FycEo1Vlh6M09EVVhxajZvNm8?oc=5",
@@ -906,15 +912,16 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTMta2xLR0k3RHpxMGZCYXhhWUF5S0xhcHpDMVVLZWpxXzh1cHpoZ2RhcGhkSXlnWUMtNzRBS1BwdFpWczBrcVF1ZjFzV3VUbFI4Rm5ZUVRvNnlQN3hJZEVEd3dnNm5nZDlJMUV5V0FDYmpDZEdCV0ZEbEhNU0otWA?oc=5",
           "published_at": "2026-12-14T17:14+08:00",
           "source": "Google 新聞 / 今周刊"
-        },
-        {
-          "title": "台光電、臻鼎、台燿全跌停，抄底前先看外資買誰！法人全喊買進理由曝光，最新目標價它上檔有172%？ - 今周刊",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEV5bXo3djY4am9Ib0tzUkcxRm9nc0VwQnh3ZG10QkpEZlYtd3B0d2JnRnRqTXdOOW1IdkZkbUExYXJkcTdzZUxnaHFacUhoNmt6NjRaa0EtZllDWWlQM3dQYjhBVDdGc3ZGMDVwR3JleXNhLVNrM2NiLUkxYkJSTw?oc=5",
-          "published_at": "2026-12-07T16:00+08:00",
-          "source": "Google 新聞 / 今周刊"
         }
       ],
       "official_announcements": [
+        {
+          "title": "公告本公司取得不動產",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "代子公司台光電子材料(昆山)股份有限公司公告建廠工程案",
           "published_at": "2026-12-10",
@@ -938,13 +945,6 @@
         },
         {
           "title": "本公司受邀參加元大證券舉辦之法人說明會",
-          "published_at": "2026-12-01",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "investor_conference"
-        },
-        {
-          "title": "本公司受邀參加統一證券舉辦之法人說明會",
           "published_at": "2026-12-01",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -979,24 +979,24 @@
         "reason": "液冷瓶頸與獲利趨勢支持保留，投信也有承接；但短線漲幅與均線乖離偏高，評分保留強度、不把動能當成安全邊際。",
         "next_week_watch": "水冷板與快換接頭出貨、毛利率，以及高檔成交量是否失控。"
       },
-      "open_price": 2195.0,
-      "high_price": 2370.0,
-      "low_price": 2040.0,
-      "last_price": 2360.0,
-      "prev_close": 2205.0,
-      "change": 155.0,
-      "change_pct": 7.03,
-      "volume": 4399,
+      "open_price": 2430.0,
+      "high_price": 2595.0,
+      "low_price": 2430.0,
+      "last_price": 2580.0,
+      "prev_close": 2360.0,
+      "change": 220.0,
+      "change_pct": 9.32,
+      "volume": 3704,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "32.18% (2026Q3)",
       "net_margin": "20.06% (2026Q3)",
       "roe": "57.6% (年初累計年化, 2026Q3)",
       "eps_single": "24.37 元 (2026Q2 單季；公司季度財報)",
       "earnings_date": "2026-11-10 (26Q3 法說會已舉行)；下一次財報/法說會日期待公司公告 | 每月 10 日发布营收",
       "event_status": "historical",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 24,131 百萬元；月增 +9.18%；年增 +38.82%",
       "latest_quarter": {
@@ -1026,7 +1026,7 @@
           "eps": "73.86 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$2,360.00，日變動 +7.03%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$2,580.00，日變動 +9.32%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI/HPC 功耗密度提升、氣冷升級與液冷導入。反向：主要客戶/平台集中、量產時程延誤、競品價格、擴產折舊及伺服器資本支出反轉。",
       "risk_factors": [
@@ -1064,17 +1064,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-72 张",
-        "trust_net": "+277 张",
-        "dealer_net": "+165 张",
-        "total_net": "+371 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 投信内资买超 (+277 张) 逢低承接，外资高档调节 (-72 张)。"
+        "foreign_net": "-592 张",
+        "trust_net": "+498 张",
+        "dealer_net": "-17 张",
+        "total_net": "-110 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+498 张) 逢低承接，外资高档调节 (-592 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 371 张 (占量 8.4%)",
+        "large_order_ratio": "法人净卖超 110 张 (占量 3.0%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+371 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净卖出 (-110 张)，散户承接，筹码短期发散。"
       },
       "price_analytics": {
         "ma20_bias": "+3.8%",
@@ -1086,10 +1086,22 @@
       "take_profit": "3,100 - 3,300 元",
       "target_price": "3,700 - 4,000 元",
       "stop_loss": "2,100 元",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
+        {
+          "title": "遭冒名招攬投資！奇鋐重大公告：投資人慎防詐騙- 上市櫃 - 旺得富理財網",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVBqZ1FKU0k3WWhYbjBJbmRRWHFpZERVdmNZOFI3RlUteVBGSEpBNEJPMjVWTlRteGNvZHQ1Y2VkU01QbzhsY0hOOGpDeU5DVVhWRUx1T0Vock1IeWFzbi1KeGMwQXU4UC1MY05oaUptT1FFNG9rdmdzblhGVmNHTHh5RVpKLTdkbFpFb0R4eUpfemZJdC1tcHowN3hqMjFYZVpKRTQ5WEQ1Z1JPcFkxQmJrUDRHa0g3WWZidzVVTFV1bUd3YTN4VEp2NGZGWVQtemc?oc=5",
+          "published_at": "2026-12-17T17:35+08:00",
+          "source": "Google 新聞 / 旺得富理財網"
+        },
+        {
+          "title": "散熱大廠奇鋐重大公告！遭冒名招攬投資 急籲：投資人慎防詐騙 - TVBS新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80MGhIWDdFWXpJZzBBOGxaOEloQTlMWlFrSXVURXJpekptUGtwcE9GeHJKOW9SMlN6NTRjTG5FaFNkempEc1VGOWY5NkFOZw?oc=5",
+          "published_at": "2026-12-17T15:40+08:00",
+          "source": "Google 新聞 / TVBS新聞"
+        },
         {
           "title": "國安基金進場護盤！低軌衛星族群狂歡「2檔黑馬」噴漲停 群創、聯發科、台光電、奇鋐飆半根 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQMUlBZ2lmYXRoTWlVMElVdHZ6emV4VVVQbmFpSkVxbVFOTXNmejZVQmRsQjR0aDc1c2I5RVhiMnZ2WGZTdGd3R2hfRXk0VEp3ekszVU5sWURUMWI0eVl2VVNqSXdBUFhQR3p1Vkpyam1McUJNZkRocW5lcUs1ZEpObXJGUVR2dW9XU1BzMjFydC0wOC1VXzN5TFhOWXBCREFNVjhDWmx5bjJ1aHNyS1BiZGJjbFp2S3R3eVJqYnVmSGRIQWJnX1RaaGZSM2tXa09YTGtHNDN3TUgyNVhHbW15eDlzRWhqdUtNSVRNMDdiZi03bWlyRHBtdFMtRS1yZDlrYTlHa1EwcDVKV2duUlRDcTBRTFZUOXJUM0I4T0xaclNHZjRFRmEtaWQxTklab2dqSmZOMEpnclpRYXJPazY0QVRJQ1JSVVNsWWZLZ3VaSkhPUFVycGx4cXduVjRhSnUyU29RZkRueHQwWHktcE9SczQzb2REbnFodU1lWFM2cmxMQQ?oc=5",
@@ -1103,25 +1115,20 @@
           "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "奇鋐（3017）做什麼？股價反彈逾五成？前三季EPS 73.86 元，從電腦風扇轉型到AI伺服器液冷廠｜股市話題 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQTVRETG5ubk5uY281aGJ4TGpWZ3FGd0hFMzBQcmhlOHpicnhWMC1GMDRweXpna1BzNkdTaUMwdWFFQjh6ZmtkRzVwdV9SNVJfN3RYaGl1TF9kUFhQSFJqM3Z6R1Y5N2YtUC04eW9KTDgtblkzV0RBRmxFendwX3pLRGxwNUlBUEowNndDZTVsZEc4SDd5OS1hZlBQY3lZY296ZWUxY0ZQY0lhd19UUjVzUTRuZmtKN0NoZEJURlBBV3B5SHBBcVlWcExTY1kyazVCOGs0N1hzTVh6QXBmdDU2d1F2SDVhTGFZMy1zVm43c0FyOFNVM0ttRDl5bDNJdlBRQ1ctNFNONzRkSmhQSTdiU08yRnlYSXJmWW1vR2hwaUFkRjdzaGFDbDZxX1l4MVpfaUF6cXVfejFvbHJ0bXhNSXR3RENNcjBuTjAtTEtlLUhCVGdMSzJvN1BzbW55MHQ4Z2RzOXkxTEJOSzhqdFJWRHZLY1BxdmtqSDJwY3NhMS0tWnZ2SlVHcWJMa2xFYk0xbFpZY1JVUHN0RWZBUW5PQVhGQlh1cUotSnFUR0xwZjZCa0ZHMW1uTW9YREZvTXhoVXBLWkVJSlRQMXZ0TjBZc1BNWWxkRUwzbFhZYzdScVBtTTZIcTZseGVmamJVVTd1REhMMVVZeE1LSm0zZld0LXJhb0Z4YXhtcVlpUnltTWtHa1dKeGhXRlBmQXV6Q0xmTnpuWWZGdkVya1RUUkI3bnpsZw?oc=5",
-          "published_at": "2026-12-03T17:25+08:00",
-          "source": "Google 新聞 / 永豐金證券"
-        },
-        {
           "title": "〈熱門股〉奇鋐水冷產品展望正面 周漲逾3成收復月線 - 鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yWWduZHkzd3lKZDJGRGo1VTQ0bXl1M2NmTmYzdFY1Uk5TMnAyeGRQTW1CdFdmZWtXWFlVamtiUEJLcFVSN2JDSVFOanVFR1E?oc=5",
           "published_at": "2026-11-14T16:00+08:00",
           "source": "Google 新聞 / 鉅亨網"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(2454)聯發科、(2303)聯電，投信買超(2330)台積電、(3017)奇鋐，法人合計買超439.66億元 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQdWJqM2d2THJIMllITXZqY0RNODA4dXg0WjhWVm1VME9MOFl6eHhBVVJqUXE3MkcwYlJFV0VpME5IcG9tMkh1ck5SaFNrcXdPMEM3WVVrN3o3d2RudXNSWGYwS2xFSXJqd1Y0S1FHcFZ0dTk3NXVDTERRSjh6TlJsMUFXR1U4aC1GXzVfZTJwMTUzZFNDRDVhbUlZdHdvSnRraC1VdDVsNXZ0VkVyaDlyRGdKMkdzOXQxX3lsdzZ0bEk3TVhfQ3Zhekdleld4NDlzLVVxdlZ0VHpSLUxocHZDT29lbGpQdW9MQjBPVkR1STRxbmtsRW9EbnIzRkk5ejdRekhIWllZQWJKZVBqSDdMTG8wd19hbVR6TEk0Z2J0TGkwY2dPTDhvS040T3ZvbHA2TTY1S0d4ODNqeGpaeXFTa0N2TEVtMzFrYkc0emVXcU1Ob0g2Z3IwQkdVakpkeHFreE9wZmd2SGtKV2dLNEJSV0hKVEptRm84MW1KVy1RNkRzWEpDRDJDeVJtWG14M3QzX2EzV1hPbFJSMDlDT3FQb3g4WmFWWHB2Q1BzMnpLWTZVWUJGVWsxSXViS2d5YkNWb3V4QWpQRU9yWTlHQ3o4eWJ0eERsQUY5OXFuaUNfRFo0X09FcFltTXdNbEN2YjlTeGV1N1hVU3pyczB0VXhhLUNKeVdOMUNSME5GNDlsaXhWZjRVWnNCU2MwTEstMjVGMDNDVnlqSVlTZzUtdEcxUC12Q0pFNmFrTUhKWXRmc1ZnZlhzUEE5d296a1NsNDBYWDZB?oc=5",
-          "published_at": "2026-11-13T16:00+08:00",
-          "source": "Google 新聞 / 永豐金證券"
         }
       ],
       "official_announcements": [
+        {
+          "title": "代子公司AVC TECH. (VIETNAM) CO., LTD.公告取得土地使用權資產及建物",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "本公司受邀參加「統一2026 Q4 全球展望冬季投資論壇」",
           "published_at": "2026-12-01",
@@ -1145,13 +1152,6 @@
         },
         {
           "title": "董事會決議員工認股權憑證執行轉換普通股之增資基準日",
-          "published_at": "2026-11-10",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "變更越南投資計畫:撤銷AVCVN美金5000萬現金增資,改以盈餘美金6500萬轉增資, 並以美金4500萬設立新公司",
           "published_at": "2026-11-10",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -1186,24 +1186,24 @@
         "reason": "Q2 營收、營業利益與淨利創同期高，法人也偏買超；但近 60 日仍為負、毛利率低於高毛利技術股，定位為穩健觀察而非高彈性首選。",
         "next_week_watch": "AI 伺服器／雲端網路出貨、營益率改善能否延續，以及匯率與關稅影響。"
       },
-      "open_price": 202.0,
-      "high_price": 212.0,
-      "low_price": 201.0,
-      "last_price": 212.0,
-      "prev_close": 206.0,
-      "change": 6.0,
-      "change_pct": 2.91,
-      "volume": 50425,
+      "open_price": 215.0,
+      "high_price": 218.0,
+      "low_price": 213.5,
+      "last_price": 216.0,
+      "prev_close": 212.0,
+      "change": 4.0,
+      "change_pct": 1.89,
+      "volume": 24975,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "6.10% (2026Q3)",
       "net_margin": "2.84% (2026Q3)",
       "roe": "12.6% (年初累計年化, 2026Q3)",
       "eps_single": "4.27 元 (2026Q2 單季；鴻海官方公告)",
       "earnings_date": "2026-08-14 (26Q2 法說會已舉行)；下一次財報/法說會日期待公司公告 | 每月 5 日发布营收",
       "event_status": "historical",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 1,260,797 百萬元；月增 -3.41%；年增 +49.33%",
       "latest_quarter": {
@@ -1233,7 +1233,7 @@
           "eps": "13.35 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$212.00，日變動 +2.91%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$216.00，日變動 +1.89%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI 伺服器與雲端網路需求、客戶平台擴產。反向：低毛利與營運槓桿、客戶集中、產品組合變動、全球供應鏈/關稅、資本支出及消費電子週期。",
       "risk_factors": [
@@ -1271,17 +1271,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "+12154 张",
-        "trust_net": "+260 张",
-        "dealer_net": "-5585 张",
-        "total_net": "+6829 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资与投信联手买超 (+6,829 张)，内外部机构共振做多。"
+        "foreign_net": "+4635 张",
+        "trust_net": "+66 张",
+        "dealer_net": "+732 张",
+        "total_net": "+5435 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 三大法人全线买超 (+5,435 张)，外资与投信合力加仓。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 6,829 张 (占量 13.5%)",
+        "large_order_ratio": "法人净买超 5,435 张 (占量 21.8%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+6,829 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+5,435 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "+2.1%",
@@ -1293,10 +1293,16 @@
       "take_profit": "315 - 335 元",
       "target_price": "360 - 380 元",
       "stop_loss": "225 元",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
+        {
+          "title": "三大法人買賣超 – 外資買超(2317)鴻海、(2379)瑞昱，投信買超(6669)緯穎、(3702)大聯大，法人合計買超43.55億元 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPTllMODE1N0lmbzJ2S0ljRU5MZ050aFRiZ01FWDBsVUp5RDRVZ0dkbk9JZzJ6YTNDLXpVSmFDYVFvbzZGVjhlejJRZmI1Y3BVb2NQdnJZUm9ZSk5qWkM1Tlo0clVQYWdtUnE2dnB0UmJxTGFOekEyUzQyekVSUlhYalFhOTlRN0xjQl9kR0QwajUwa2pqMk9UMXZjQkI5YnRUNWpCUW8yblZZa2V4ZG52OVktQzJoMFp4eHdkcGlMYWs2aHR1QUJ6RG1ZNmVVWmRtbFpTWXRvQWxWajgtRFpUZU12YW9uQVJxcmNJOVR2MWlTcVZ4amVVY3RzQmU1OHZ0emdQbmlyUW1HR0YtQ3IzYTE4T21nLWRIc0QydnEyVU45elRNVW96aVhXWThVU1J0RERyd1ZGbmFPSGdVRFk3RTVJSXU3TFJFYkIxdzM5VDRrWjJval9DeVJqTHlGTEhfNHZCczFscHRCcTdBWDV3U291RVdEYWF0VDJKLTFkT2RVVXBwWC1wZ1NhMEJka0kyeHJuajBFLXZMaFlMdkFnT0JHVW8zNGpUZThYbC0wSjFZQkNpZi1LTzBOd1h4XzgzZUJXQ1Nyc2Y0anUzYU9nZXEwZWFWX1M2RDhZVDBXOUJab0lHbkF5SW82ZFAtWVJZNERZWWVaMXJvaUtDcFVEMUVyQ29feWJkNGtHVndsamdjbHRheWNqdG91N09IdVpoSGNHWlpvVjB0N19ESmR5SGJwUGNWT2JvM3drNUtzWmxwZ2ZwcFE?oc=5",
+          "published_at": "2026-12-16T17:24+08:00",
+          "source": "Google 新聞 / 永豐金證券"
+        },
         {
           "title": "鴻海1萬元孫公司47億買綠能公司 富邦擬砸42億入股 - 民報",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTemhaYk81VjZMYzlYLTZOQ1VfYUZWTlBVSkpqNEhzcXFIcXBLdjVMYktSV0Z5Skw1YnE2V3B6NEUxdkFMNXk4TnZFNGlhZjkxZ3h0eEl3Q3RUQTZHRUI1WW1yWVY?oc=5",
@@ -1320,15 +1326,23 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTTl5blhxMUdvQ3RIOTNlY3FhUHRsWGFRaTNaZVNLR21PQTJpMlIwejhIajlvYlY0ZnNCRGhNY3N5U0lCVnZDQnJzZw?oc=5",
           "published_at": "2026-12-14T08:47+08:00",
           "source": "Google 新聞 / 鉅亨網"
-        },
-        {
-          "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
-          "published_at": "2026-12-11T11:07+08:00",
-          "source": "Google 新聞 / 永豐金證券"
         }
       ],
       "official_announcements": [
+        {
+          "title": "代子公司亞灣超算股份有限公司公告取得算力叢集及相關設備",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
+        {
+          "title": "代子公司利億國際投資股份有限公司公告取得EMP Auto sp. z o. o.之股份",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "代子公司鴻揚創業投資股份有限公司公告取得義和能源股份有限公司股份",
           "published_at": "2026-12-15",
@@ -1346,20 +1360,6 @@
         {
           "title": "公告本公司取得利億國際投資股份有限公司股份",
           "published_at": "2026-12-10",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "有關集團部分資訊系統遭受攻擊之說明",
-          "published_at": "2026-12-02",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "公告本公司115年度海外第一次無擔保可轉換公司債之發行， 已依中國證監會發布之『境內企業境外發行證券和上市管理試行 辦法』進行備案",
-          "published_at": "2026-12-02",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "category": "company_disclosure"
@@ -1393,24 +1393,24 @@
         "reason": "電源與熱管理屬資料中心必要環節，獲利連兩季走高且本週動能回升；但 60 日仍弱、PER 偏高，先列核心追蹤，不追高。",
         "next_week_watch": "資料中心電源與熱管理訂單、營益率再上修，以及 60 日均線能否收復。"
       },
-      "open_price": 916.0,
-      "high_price": 980.0,
-      "low_price": 870.0,
-      "last_price": 971.0,
-      "prev_close": 919.0,
-      "change": 52.0,
-      "change_pct": 5.66,
-      "volume": 20248,
+      "open_price": 999.0,
+      "high_price": 1040.0,
+      "low_price": 998.0,
+      "last_price": 1035.0,
+      "prev_close": 971.0,
+      "change": 64.0,
+      "change_pct": 6.59,
+      "volume": 12258,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "35.47% (2026Q3)",
       "net_margin": "14.28% (2026Q3)",
       "roe": "29.0% (年初累計年化, 2026Q3)",
       "eps_single": "9.68 元 (26Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 71,959 百萬元；月增 -3.63%；年增 +42.37%",
       "latest_quarter": {
@@ -1454,7 +1454,7 @@
           "eps": "26.64 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$971.00，日變動 +5.66%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$1,035.00，日變動 +6.59%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI 資料中心擴建、電力轉換效率、液冷與電網投資。反向：雲端業者資本支出週期、材料/匯率、海外擴張成本、電動車需求與高估值對利率敏感。",
       "risk_factors": [
@@ -1491,17 +1491,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "+1755 张",
-        "trust_net": "+330 张",
-        "dealer_net": "-1455 张",
-        "total_net": "+631 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资与投信联手买超 (+631 张)，内外部机构共振做多。"
+        "foreign_net": "+480 张",
+        "trust_net": "+344 张",
+        "dealer_net": "+37 张",
+        "total_net": "+862 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 三大法人全线买超 (+862 张)，外资与投信合力加仓。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 631 张 (占量 3.1%)",
+        "large_order_ratio": "法人净买超 862 张 (占量 7.0%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+631 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+862 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "近 3 個月回落約 25.9%",
@@ -1513,42 +1513,49 @@
       "take_profit": "依獲利與趨勢再評估",
       "target_price": "不預設固定目標",
       "stop_loss": "跌破基本面假設即檢視",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "今年才開始玩台股！他買0050、台達電「5檔全套牢」賠逾21萬 最慘部位狂虧30％ - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSHM2M3ZiWkd6LUxPOTdvelZweVNuOF9ZNGdOT3RCSU9fU1gtUnJsYWhWNllvVXFrX0hIMHlCM3NmSW5rYVo3YjZPMDRwamIya19YcUJ6aGtxellVem9iMXRuaXMyblZKUmtyVjQ5VE5NdVI4TDdYR3BKR2xQXzBGLUh6U3dFYnlKZmVHa2MwT2pVR0lvMG1jZlBlazFLZklVV1VMa3A2SEZtQkZkRVM4bnhLU2NWbkVUQnlsMl81bUZaZWFPWGNvT0N1am1ITXNSNjNkeHJvdHpGWWQ2dzFiTlpQZnNNRXYzTDJiWkxqNkdaUWpCTEtkalNMMlFUWERXaVhKOTFaZnZoQlc4MnpRSDk0Vkl3VDN6MlBRNTJFVnpfb0ZleTVqdDJySUdQSnV1alFTM2V5UGdMel9XbGRrM0Q3XzRMVFV3Z21PWUs3UG1vZ0lXeGlqTTBB?oc=5",
-          "published_at": "2026-12-16T15:15+08:00",
+          "title": "快訊／一度狂飆1500點、台股終場守住3萬8！台積電大漲70元、台達電噴6.59％ - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOeldxWlBRblZIc3lzWllubEJSUlIwTE85QUZfX05iOGRYUkFXM3pmdTNMSlBhLWhqVFNXeEd1WGNRQnF4N09fYmxGTDhFVW12OE9XVU1yVTF6bl8yVldrR1JFc2RQWTFRZzFKWldGOVN5Qk9uMDlmYkphd285REsyQ3RqNHJDaHpDTlBOZy1aelJKNGlPZzJRMFlBX0RFdmJxUW5sNGo1VVhZaUdtM041UGE1OWJwSGlHU0liTmdWQ3VBQ3NucHRiQzZVQm1RZTRBRGduWF9fOS1WdDRaV3BBSVh5UzhNUi1aMy0xS2k2SDVmQkxkRXBFcGROOGJ2VGxaSEVQYnZLUjQ3YzNsZ2lyMV9lcHdXajBSZjUyUUZzbFlLbl84MFc1QU5ackNmZDJaZ3M2dVhmMVNfMEtTNHJIUEctWXdQdmJSbFZJZlhzU1NtamtQX2Y4YWI4eE1CZHdrVEhYNEFCM3c5VkJlbUhZdXdqcTY0YXgtYlYzeXFnd1A?oc=5",
+          "published_at": "2026-12-17T13:58+08:00",
           "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "2308 台達電- 毛利與獲利回升- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52Uk5rZy1ZOUs2b2ljdnlhcWV3RmstUjZYZ2lMcDlqUzlpRjhVS1Y5dGxkYjEwaVhWcTM1Tlc5NmVRV1hOUTdkaTU3MGVXcDVCTXZSUk9NaUI?oc=5",
-          "published_at": "2026-12-16T10:11+08:00",
-          "source": "Google 新聞 / CMoney"
+          "title": "台達電套牢近60萬！他手握580股想續抱 過來人建議：分段停損比較適合避險 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNVHp1S0I2STNiaGxYd255Q3FUaUdFc3F3bzY0empsN003NXQ4Sk4xQ0VmWW4tNGVrU2prZUdpMFJTTlBfRmJFQVg2ckhINFZqWnV5ay1SLW40ek1NUG5GNWZVajFZYWJJdks0NFBuT2wtVGtCVmtHNDZLVFVWNW9panpUcWI5bVk2MjZmeng5UEM1YU5wVHhaUmpHd0xlcmVrdmhTQ0E4bjc5Ry1tZ3A4eTdsUEV2WWd2all6VnVqUHFHODJBdF9Id19zUWtiUjNVeHYwakhSc29zMGNRaHUyUnlrd3l4VTh6VkpPRzNRNmlQT0h3WW5kZzhpUThfYkZ5c2NEUTAtNXVpQUJEQ21yR1hic29GUDdoOHE4MS1DZXpSOWlrQjNiYVBsMndnSmZvV2tJOUxETUhRV2xTZ1FrZWZKTzVvQWV2b0FvcGFFTHJtSlROQUk2WkhZc1FUUG1DQmFreUMzVURHSmFEODNLWVJRSW9GMjR6TnhkcTFsRVUyZ29obTdMUHplaXRrd2tfMFBnTmZQb0xNNWQtTzVZeGdINUttbUZXVkJyYkhNZUpIaFBfenlRT2ZTeHdQUzdrbVE?oc=5",
+          "published_at": "2026-12-17T11:31+08:00",
+          "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "2308 台達電- 空軍似乎遭到國安擊落- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93X3hKd2tsQXdIekQtaGJmTFdQSV9oWGo1bEtMckR4aVBtQy00bU14QTFKS3NicXp1Sk0xQWZhWmVvdnlsSUlMQkFqUUJrdEVQM09fU0VjRUc?oc=5",
-          "published_at": "2026-12-15T19:12+08:00",
-          "source": "Google 新聞 / CMoney"
+          "title": "台達電強漲6%重返千金股「該追嗎」？分析師曝關鍵：短線客要再等等 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQSU0zbFdhM3NKWG1YWU1DdHkwRUlFSHJXRmc4a3pUa19wRFd6Wnc1RndtWlJIemt1Y2xrbTR3bVp4d2Q1LV9HTlFuZVJGQlhLMDl0TWJ5ajFPaTYxcWRkRlZEazZPQ2VSVF9OZHoxeHRHeVJZcDRNODY2cmZsSWd1T1pjQ25YcjE2MGRSb0pocjJrMV9DTS1kUlNqYzN5WFNqN2N3Y0ttdzZNeWVFNUtmWmxRRVZCbTNPMExJOGtUMHc2T0RRdnBZTFFfZjBvTlUtUG5XMkxwQmR2OXBUQm5mSEdZT1YzTS04b2FsUDVSN2lfcnNQLVVqVXBiaHZqbFk2MGNRR29wZVJPMnZNVG91eHk5Tk5JRlZIWi00X2tIZDNJX3NmbEQyZ1VOMlJGQVVEVUdiVzlvaV9oRGFFd1hKamUtSS15OG82Mm9tVVFQcWJKYXp2SG82aTFxWFl3bEFRRVVEdXcwcGQxVGtrYjVCMmZpaDh4NTlBNHZNS0h4YUg0dVhMTzJEQW82bGY1X1pXc2Y5SGd4eU84QmdfMmdXUXJXZ3ZPUnluOXJWMV9jb0Y5RG5vQWlfZ2l0cFJLT1l1cFpYcg?oc=5",
+          "published_at": "2026-12-17T10:56+08:00",
+          "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "2308 台達電 - 買爆達達，人生發達 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LbXJkam9KRUFDTEFXZHcwbWxRNl9CVlRRN3lQTnpyVktqUFVXNTB1aXVuLWxYdjdoOFI3TnBPbnJVekg4VVFSNjFFZVU0TUpSTnR0NnprUVQ?oc=5",
-          "published_at": "2026-12-15T17:08+08:00",
-          "source": "Google 新聞 / CMoney"
+          "title": "千金股滿血復活！股王信驊領8檔直奔漲停 台達電大漲逾5%重返千元俱樂部 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMlk5RWgzU3lfXzVxV3dEaC1hV3BzNHRiLUo2VFBGNFV1NFZUczlFSzd2QjFmUnltUmhJaVZGc092ck52TVZ6MF9hLUJ6OFBlZkdyUjNGeFlVaWVFcW03XzNicWdPWUZJUkNPVF9PWmlmaHlMMFBsVklqZkh1ZWJQd3JVdlFwQXUzVjFLUlB4YkxOY2doUEVCM3lPYURNd0RzdkNTY1FjSmxGczlkeXprSVRZOVp0a3FZbkJfWWdNZl9KZ0pxakFjNG5oaW5pMEVNZThBbDVCSFlVcENiTldFb1pQdWg4RHR6SXdMRWhhMmFiUTF6SVY2bGl6TExvYUxJaEM4bFZIQnhNWU1zaUtjSGh2Z2R3ZUtuWGptUExrSl8yNVBfaDA4VHhuQU5KUWxrR2s3R1JyVTA0c3RwNVNNa19rd2lTM2pJcFlfTjdJd3lGVi1rdGdJZXM3ajVldnY4OHFlSFd4NWpwYkl1RFFSN1liYllHYTBHcjFndzl2SVNFamtOZkZzWElwd3ZUdVFISEhGS3ZHRlVYb0tCc0hySHlXOWN1TS1QU3J0R0tUM2JLUVZzdlZZWlBqRS1tOWMwcnh4Y3pCSGk1NklHWVp3cTBCMA?oc=5",
+          "published_at": "2026-12-17T10:22+08:00",
+          "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "2308 台達電 - 無救！ 完全沒有任何底！ - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqMjhQN3dGakhDQk9aeGIxQW0xdG44OFl1NVowNUNFVlhTMU9TSjZ0VVBzdS1PczU3OVdfQ1dpQ1o3M1lSNExlVnhlZDNEc0VZbUdYZm9zdmY?oc=5",
-          "published_at": "2026-12-15T16:53+08:00",
-          "source": "Google 新聞 / CMoney"
+          "title": "今年才開始玩台股！他買0050、台達電「5檔全套牢」賠逾21萬 最慘部位狂虧30％ - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSHM2M3ZiWkd6LUxPOTdvelZweVNuOF9ZNGdOT3RCSU9fU1gtUnJsYWhWNllvVXFrX0hIMHlCM3NmSW5rYVo3YjZPMDRwamIya19YcUJ6aGtxellVem9iMXRuaXMyblZKUmtyVjQ5VE5NdVI4TDdYR3BKR2xQXzBGLUh6U3dFYnlKZmVHa2MwT2pVR0lvMG1jZlBlazFLZklVV1VMa3A2SEZtQkZkRVM4bnhLU2NWbkVUQnlsMl81bUZaZWFPWGNvT0N1am1ITXNSNjNkeHJvdHpGWWQ2dzFiTlpQZnNNRXYzTDJiWkxqNkdaUWpCTEtkalNMMlFUWERXaVhKOTFaZnZoQlc4MnpRSDk0Vkl3VDN6MlBRNTJFVnpfb0ZleTVqdDJySUdQSnV1alFTM2V5UGdMel9XbGRrM0Q3XzRMVFV3Z21PWUs3UG1vZ0lXeGlqTTBB?oc=5",
+          "published_at": "2026-12-16T15:09+08:00",
+          "source": "Google 新聞 / Yahoo股市"
         }
       ],
       "official_announcements": [
+        {
+          "title": "本公司公告擬取得不動產使用權資產",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "本公司代子公司Delta America Ltd.公告擬取得土地及建物",
           "published_at": "2026-12-15",
@@ -1572,13 +1579,6 @@
         },
         {
           "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東常會",
-          "published_at": "2026-12-01",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
           "published_at": "2026-12-01",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -1613,24 +1613,24 @@
         "reason": "Q2 EPS 與營益率改善、800G／1.6T 卡位明確，基本面維持首選；但股價仍低於 20／60 日均線，且本週三大法人同步賣超，暫不把核心追蹤等同於立即買進。",
         "next_week_watch": "7 月營收、800G／1.6T 訂單能見度、法人賣超是否停止，以及股價能否站回 20 日線。"
       },
-      "open_price": 1560.0,
-      "high_price": 1730.0,
-      "low_price": 1490.0,
-      "last_price": 1700.0,
-      "prev_close": 1585.0,
-      "change": 115.0,
-      "change_pct": 7.26,
-      "volume": 6627,
+      "open_price": 1750.0,
+      "high_price": 1870.0,
+      "low_price": 1745.0,
+      "last_price": 1830.0,
+      "prev_close": 1700.0,
+      "change": 130.0,
+      "change_pct": 7.65,
+      "volume": 7062,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "18.79% (2026Q3)",
       "net_margin": "11.33% (2026Q3)",
       "roe": "52.8% (年初累計年化, 2026Q3)",
       "eps_single": "19.78 元 (26Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 46,599 百萬元；月增 +4.34%；年增 +106.61%",
       "latest_quarter": {
@@ -1674,7 +1674,7 @@
           "eps": "58.09 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$1,700.00，日變動 +7.26%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$1,830.00，日變動 +7.65%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：超大規模雲端業者 AI 投資、800G/更高速交換器迭代、開放網路。反向：大客戶集中、交換器世代轉換、供應鏈瓶頸、競爭與資本支出週期。",
       "risk_factors": [
@@ -1711,17 +1711,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-643 张",
-        "trust_net": "+551 张",
-        "dealer_net": "+312 张",
-        "total_net": "+221 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 投信内资买超 (+551 张) 逢低承接，外资高档调节 (-643 张)。"
+        "foreign_net": "-351 张",
+        "trust_net": "+1135 张",
+        "dealer_net": "-17 张",
+        "total_net": "+769 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+1,135 张) 逢低承接，外资高档调节 (-351 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 221 张 (占量 3.3%)",
+        "large_order_ratio": "法人净买超 769 张 (占量 10.9%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+221 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+769 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "近 3 個月約 -7.2%，相對大幅上漲後整理",
@@ -1733,7 +1733,7 @@
       "take_profit": "依訂單與 EPS 趨勢再評估",
       "target_price": "不預設固定目標",
       "stop_loss": "營益率與訂單能見度轉弱即檢視",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
@@ -1762,10 +1762,10 @@
           "source": "Google 新聞 / UDN"
         },
         {
-          "title": "智邦股價強漲逾7%！外資最高喊3200元，法人看好2027年三大成長動能 | 下班經濟學 | 財經 - 風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZSjdCbWJEbGxQRzJad2NmS2RTNi1SaktLXzJXZDhVaDhSRnp3UTlEbmV6WFBTUHJTTVZ1S2g3bFMyRHFJNDhyV2FvQU5jZw?oc=5",
-          "published_at": "2026-12-03T16:00+08:00",
-          "source": "Google 新聞 / 風傳媒"
+          "title": "今日漲停股｜資安網通PCB搶鏡，智邦、健鼎、美時亮燈 1209｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNVUhtQkNtcVFBVDRaUWhacU9kOVA3YWxUZUFOdGhGTGtGMjI1LW1DTW1NUWdJc3oyd0kySk9ObUloMUNHUkxGOEtsYlJJWHlvVWoybDB2U2hWQ0RUaXcybnJZb1pLd3pRc1E5LUhPNW00eVZrSkE4Q0NRNnRQUzhuX2Z1OWY4WmNibDFJTURpdGpxLWE5eTB3Y2ozcjdoS2o3MlZpWnBHMTFReDdnOS1oUEVUUmVRUDlqQVlPLTZKTTVvRHdmZGdnX3JPUVJCVTJKVXJpRWlqaXBDUF8zNDhhVjVRZGdvTXNfcXc5U3o0d3RNNkpnb3A4WFRSdGRoM1BNVThPb3E2OEVSa2VtbjZXMHhWc0ZGVXpEbXZwNUxQek81RHZ5czBFRGJSdUNLMHd5bk9ZMXJJY1R1dnJNbWdJOWd6Y0IzZXI5OTFORHF4WVczcXpmN3JWbnVPUDY1c1ByMVMzUjd2blRKYV9JLUZ3aG1IemxfUQ?oc=5",
+          "published_at": "2026-12-09T15:00+08:00",
+          "source": "Google 新聞 / 永豐金證券"
         }
       ],
       "official_announcements": [
@@ -1833,24 +1833,24 @@
         "reason": "連續三季 EPS 創高且測試設備技術門檻高，獲利分數最高；但近期價格走弱、PER 與一年漲幅偏高，採回檔觀察而非追價。",
         "next_week_watch": "先進封裝／光通訊測試訂單、毛利率與自由現金流，並觀察跌勢是否止穩。"
       },
-      "open_price": 929.0,
-      "high_price": 957.0,
-      "low_price": 847.0,
-      "last_price": 930.0,
-      "prev_close": 941.0,
-      "change": -11.0,
-      "change_pct": -1.17,
-      "volume": 6212,
+      "open_price": 976.0,
+      "high_price": 1020.0,
+      "low_price": 956.0,
+      "last_price": 1020.0,
+      "prev_close": 930.0,
+      "change": 90.0,
+      "change_pct": 9.68,
+      "volume": 2730,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "59.83% (2026Q3)",
       "net_margin": "34.53% (2026Q3)",
       "roe": "50.6% (年初累計年化, 2026Q3)",
       "eps_single": "約 12.15 元 (26Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 5,336 百萬元；月增 -14.68%；年增 +108.61%",
       "latest_quarter": {
@@ -1894,7 +1894,7 @@
           "eps": "34.61 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$930.00，日變動 -1.17%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$1,020.00，日變動 +9.68%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI/HPC、先進封裝、光通訊及高功率電源測試。反向：半導體設備景氣循環、客戶驗證遞延、接單認列時點、研發投入及高估值波動。",
       "risk_factors": [
@@ -1931,17 +1931,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-466 张",
-        "trust_net": "-47 张",
-        "dealer_net": "+291 张",
-        "total_net": "-222 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资与投信偏空调节 (-222 张)，机构筹码阶段获利了结。"
+        "foreign_net": "-472 张",
+        "trust_net": "+83 张",
+        "dealer_net": "-1 张",
+        "total_net": "-390 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+83 张) 逢低承接，外资高档调节 (-472 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净卖超 222 张 (占量 3.6%)",
+        "large_order_ratio": "法人净卖超 390 张 (占量 14.3%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净卖出 (-222 张)，散户承接，筹码短期发散。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净卖出 (-390 张)，散户承接，筹码短期发散。"
       },
       "price_analytics": {
         "ma20_bias": "近 3 個月約 -22.6%，高檔修正",
@@ -1953,16 +1953,10 @@
       "take_profit": "依 EPS 與毛利率再評估",
       "target_price": "不預設固定目標",
       "stop_loss": "獲利趨勢反轉即檢視",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
-        {
-          "title": "【00403A】12/03 操作日報｜經理人大舉加碼致茂近八成 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QN1JtUDE1MW9SaDVfT09NTjZBejc0Qy0tV1JYMDM5N1dtUUZfRGt2WG1PaV9TOW8tNmU2UmtEeGVrQ0o1Um9ycEtER2xvZ0lSVFBXc3lWaWRTMlNJTDdZQ3BtZ2NlcG9va3hCX0M4Wm1CQmNrbW82VUd0V3ZQdw?oc=5",
-          "published_at": "2026-12-03T16:00+08:00",
-          "source": "Google 新聞 / CMoney投資網誌"
-        },
         {
           "title": "致茂(2360)法說會預期訂單將遞延，股價轉弱-朱家泓X林穎 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR01KM0NPajFoU0xLa0FGQ2hFZEF2bzBmY3o3TWRfVnJfa294U3NoaTJxamx0TEw4eS1uRkE2WGZsUWZvVjlDLTFicHAwMzBnVTZoYjRhRDZiS1NQTzRFQUdYT2o5SXc2aFlURW9ITEkyTVgwUVUzRTV3MF9seFBGaHpxWFFQWVpBZ0E?oc=5",
@@ -1980,6 +1974,12 @@
           "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOdFdLN3dkb1FEWGdPUlNZY0VKVDdjZUtNVE9zZ3lUSk9NNmdERkNjaFZKOGFMMnlxYlVmdmpSY211aHFKd2N4bDJDaGVqRVBqUnVXT2prODlKZFA1b084M09wN0poeGtqVTg4bjJnM19RMjQxZTJrWXRlNEhMT2JtX2JIdkQ1cXJKLXNleWQ1M2JEU2NMdXFVZVd5ZC1JWXFwRjlleGVwbEczWklMQWpRclRMRzEzM3BRY1BNc2ZGeTNJcXJrX0NaTGptam9BQ1ozT05mZUx6MDR6TmZBYmdTbGh2enZtNjJRV1JORUs0bklneXZjUy14dEppRHFRME1QV0JpZVBycFFHV2xrdWtzQ1oxM21kcnF1V0E1dFVNYnNqZ2x5UXBLMXZiLXd0a1NxaFNnODNiNUFGQlBGVTNFa0RNMGhzUkhZX3pnTXNuZjJsYXQyU190c1pqSzRGUjlKOW43clEtX0Uxa1FvQXhqX0MzeFVrc3VwQm0zYWlCMkVNSktzYlJJNzAxaTAtQ2RwZ2VqdUM4dEVxOHFLMzRmWFl0ZTZ2cVd2cXlvTHI1SFFpTE5K?oc=5",
           "published_at": "2026-11-26T16:00+08:00",
           "source": "Google 新聞 / Yahoo股市"
+        },
+        {
+          "title": "黃仁勳回歸AI技術路徑前景清晰頎邦、世芯、智邦、致茂瑞銀列首選可逢低布局- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fR3A2S0FydVdvYUNoSjQ4TWVxTTJ3Q0ZIWm52SE42M1NBRlFhUXJIVUhSUW9zOGdvalZWb0swSWt5WlpaUllaR3R2ek9iQ1huR0Q5VUhZVFdLQ3pUTlVF?oc=5",
+          "published_at": "2026-11-26T16:00+08:00",
+          "source": "Google 新聞 / 工商時報"
         },
         {
           "title": "AI「賣鏟子」造富潮！台灣14晶片大亨身家暴增逾4成 致茂、鴻勁創辦人躋身億萬富豪 - 鉅亨網",
@@ -2053,24 +2053,24 @@
         "reason": "Q2 EPS 反彈、先進封裝技術與產能具卡位價值，行情也轉強；但營益率改善尚需連續驗證，且擴產折舊會壓縮彈性。",
         "next_week_watch": "先進封裝稼動率、營益率連續性、資本支出與折舊負擔。"
       },
-      "open_price": 472.5,
-      "high_price": 502.0,
-      "low_price": 446.0,
-      "last_price": 492.0,
-      "prev_close": 482.5,
-      "change": 9.5,
-      "change_pct": 1.97,
-      "volume": 26712,
+      "open_price": 516.0,
+      "high_price": 539.0,
+      "low_price": 516.0,
+      "last_price": 534.0,
+      "prev_close": 492.0,
+      "change": 42.0,
+      "change_pct": 8.54,
+      "volume": 17945,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "21.17% (2026Q3)",
       "net_margin": "10.50% (2026Q3)",
       "roe": "19.6% (年初累計年化, 2026Q3)",
       "eps_single": "4.80 元 (26Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 95,030 百萬元；月增 +7.24%；年增 +61.56%",
       "latest_quarter": {
@@ -2114,7 +2114,7 @@
           "eps": "14.17 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$492.00，日變動 +1.97%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$534.00，日變動 +8.54%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI 加速器、HBM/Chiplet 與先進封裝產能需求。反向：高資本支出與折舊、稼動率、客戶集中、封測景氣循環及不同業務的利潤率差異。",
       "risk_factors": [
@@ -2151,17 +2151,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "+1375 张",
-        "trust_net": "-2165 张",
-        "dealer_net": "+920 张",
-        "total_net": "+130 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 外资主力大幅回流 (+1,375 张)，投信阶段获利减仓 (-2,165 张)。"
+        "foreign_net": "-13 张",
+        "trust_net": "+536 张",
+        "dealer_net": "+161 张",
+        "total_net": "+685 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+536 张) 逢低承接，外资高档调节 (-13 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 130 张 (占量 0.5%)",
+        "large_order_ratio": "法人净买超 685 张 (占量 3.8%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+130 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+685 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "近 3 個月約 -2.4%，相對穩定",
@@ -2173,14 +2173,20 @@
       "take_profit": "依封裝稼動率再評估",
       "target_price": "不預設固定目標",
       "stop_loss": "資本支出與折舊失控即檢視",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "日月光投控(3711) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSdEl5ZzRfRlFXd0w4Zks2MmRNX0U5bEVQWEZycWhVLUc4VWRGOU1mX196ODh1Xy1HN2w3aFFxRWR4RjNNa2V2dzJyLTRhRnVMOFZz?oc=5",
-          "published_at": "2026-12-16T19:06+08:00",
+          "title": "日月光投控（3711）訂單轉入加快擴產－熱門話題｜股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81WTBkdEEwUDBMa0k2WEY1X2hEUGZMVUtrS1Z0b2hWY21PZ1FVWWEyaXI4akNBdndJcVZ5V2RpcmhxamJhdmxuWHY2N2xhNGhVa0sxSzd6dm5PSXFiNGhUNDkyeHp5eERwYUxYVzRXZmUyUjVVd3l1V0ZKNWY?oc=5",
+          "published_at": "2026-12-16T17:28+08:00",
+          "source": "Google 新聞 / CMoney"
+        },
+        {
+          "title": "3711 日月光投控- 拼AI拼漲停- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Yc0o5MXozRHpzWVFCX1diWlBGZ0I1SFliYkxSNXVqRDc2TEZkM25aTUw4Y3FwRkNhM0FMS1l6eERFMkdIdV84S2FQa0hwT2J6Q1FlYzJ5NlM?oc=5",
+          "published_at": "2026-12-16T15:28+08:00",
           "source": "Google 新聞 / CMoney"
         },
         {
@@ -2200,15 +2206,16 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaRXE3b001VjB6elVnQ1Z1R0ZIUnRUMXJzNHZOaS1haEYtSVNvN1JDZm9yN0hYOUFWalNTLThhMEdDbFZfdEp6VE9XYVRMc2o1MmhoSWhLQTQ?oc=5",
           "published_at": "2026-12-09T15:23+08:00",
           "source": "Google 新聞 / CMoney"
-        },
-        {
-          "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFTcTdrVTVDazNITDFud29jcUt4NnhIOGkyR2E4c0hwN1lVNF9aVGZEOW1NaS1qLWJkSEJnUDlOb0tzUl9hM1dTX1Y5STNNMzJNZTJkenE3QS1YcjMtZVBnY1hfNkVVaEhXeWh5SDRYc1N3UDhLajQ2bDVfbkNzTHNMRkFLX2cxNjVSYkdhYUxLaVUzcFVpQ2xzYzU0dmFqU1o5OGlrbURVendfcUR6ZktZMTZDVG9XMFE?oc=5",
-          "published_at": "2026-12-03T16:00+08:00",
-          "source": "Google 新聞 / StockFeel 股感"
         }
       ],
       "official_announcements": [
+        {
+          "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
+          "published_at": "2026-12-16",
+          "source": "TWSE 上市公司每日重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "category": "company_disclosure"
+        },
         {
           "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
           "published_at": "2026-12-15",
@@ -2232,13 +2239,6 @@
         },
         {
           "title": "代子公司日月光半導體製造(股)公司公告取得土地使用權資產",
-          "published_at": "2026-12-14",
-          "source": "TWSE 上市公司每日重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "category": "company_disclosure"
-        },
-        {
-          "title": "代子公司環旭電子(股)公司公告變更登記完成",
           "published_at": "2026-12-14",
           "source": "TWSE 上市公司每日重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -2273,24 +2273,24 @@
         "reason": "高階 SoC 與 AI ASIC 設計能力維持技術門檻，短線行情轉強；但 PER 偏高、近 60 日仍弱，且 AI ASIC 尚未完成規模化獲利驗證。",
         "next_week_watch": "AI ASIC 實際營收／毛利貢獻、手機需求與客戶自研競爭。"
       },
-      "open_price": 3310.0,
-      "high_price": 3590.0,
-      "low_price": 3165.0,
-      "last_price": 3510.0,
-      "prev_close": 3355.0,
-      "change": 155.0,
-      "change_pct": 4.62,
-      "volume": 12279,
+      "open_price": 3600.0,
+      "high_price": 3655.0,
+      "low_price": 3570.0,
+      "last_price": 3610.0,
+      "prev_close": 3510.0,
+      "change": 100.0,
+      "change_pct": 2.85,
+      "volume": 9425,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "46.28% (2026Q3)",
       "net_margin": "16.44% (2026Q3)",
       "roe": "21.9% (年初累計年化, 2026Q3)",
       "eps_single": "15.28 元 (26Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-13 16:52:44",
       "latest_monthly_revenue": "2026-11 營收 71,505 百萬元；月增 +29.95%；年增 +52.48%",
       "latest_quarter": {
@@ -2334,7 +2334,7 @@
           "eps": "47.94 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$3,510.00，日變動 +4.62%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$3,610.00，日變動 +2.85%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：手機平台升級、邊緣 AI、Wi-Fi/連網、車用及 ASIC 專案。反向：手機需求與季節性、客戶自研晶片、晶圓代工成本、產品組合及 ASIC 專案驗證時程。",
       "risk_factors": [
@@ -2371,17 +2371,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "+380 张",
-        "trust_net": "+79 张",
-        "dealer_net": "+275 张",
-        "total_net": "+735 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 三大法人全线买超 (+735 张)，外资与投信合力加仓。"
+        "foreign_net": "+1550 张",
+        "trust_net": "-560 张",
+        "dealer_net": "+16 张",
+        "total_net": "+1006 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 外资主力大幅回流 (+1,550 张)，投信阶段获利减仓 (-560 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净买超 735 张 (占量 6.0%)",
+        "large_order_ratio": "法人净买超 1,006 张 (占量 10.7%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净买入 (+735 张)，筹码向法人端汇聚沉淀。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净买入 (+1,006 张)，筹码向法人端汇聚沉淀。"
       },
       "price_analytics": {
         "ma20_bias": "近 3 個月約 -15%，高檔整理",
@@ -2393,39 +2393,39 @@
       "take_profit": "依 ASIC 營收再評估",
       "target_price": "不預設固定目標",
       "stop_loss": "獲利與 ASIC 時程轉弱即檢視",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "2454 聯發科 - Ai發展大利多！ - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02cTBtMmY5ZnpidVRfYUc5QzBQUC1OVlVnZzlIOTI1bHo0V2hwTEx6M00wLXhXNzFsSDNLd1A1THhsUGJRaXFUYVp3UlJEaHVPYk1MWXo4QTA?oc=5",
-          "published_at": "2026-12-16T12:28+08:00",
+          "title": "2454 聯發科 - 法人一日買超金額排行榜- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDYWVPdlZnZkZSVi1FeDdYamZRTm14Mnp4c0w2aDBfREpBQ2tOcl9xU3A0elJRN09xTTFLREhtMEtnWDVsaE1lQ0Q4MHowc2hHYjVvazV5d24?oc=5",
+          "published_at": "2026-12-17T20:17+08:00",
           "source": "Google 新聞 / CMoney"
         },
         {
-          "title": "多軍集合！ 聯發科、記憶體、面板雙虎全衝出 台股翻紅大漲570點 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOOVBfVURYOC04QnNacTNwUmYyOGtIU1RCZG9jbmJDdWl1eDdUT3B0a0Z6eHFoS0FWY2JQNTltZ0p2cnAwd2JBSVV5ZUs1SzFuOGVHdVlPeGU0RVJTUTVhdGF1b2RGRnV6QTFtT3FoSzU0cTNWZUtvTlB6SUhsLWlkTFFuZTR2QWV3VVl2MElhbFFMd29Ub1h3blZQeHlhdkNaVXJkMk43SENMcHp6YzM3NzAwR1Q2SjNxRFAxYV80d1lmRDBqMG45WE51MkVhZ0doZnI3Ni1RYklaNzAzaExUSjI5ZUVxbHlQYzRUdWV1eWt1UW16aXdVUzNYTE5sbXJac0dOYWJHYjRLZnRORlFJdDY0TEhrU0IxemRJdGl1NXJrYl9vQTFoNDVqWVBLVXBhM04ySG1Sc3VnLUxWV1M4VDNFdWtuUUxoOWZpOXlpb09tVHpJMVNmMHdXVE9Ja1ZydkppV3IxU0NxMTFkM2oxUDREdGZUNGV5NjNMOXEybERnRjJl?oc=5",
-          "published_at": "2026-12-16T11:24+08:00",
+          "title": "2454 聯發科 - 股票更難被關禁閉！金管會明起放寬兩大規定權值股大解套- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZekFyMVc2ZFVIV0k1WVBZQVZJdFUxeUVFNE5MMjd4YVJzZHVnMzZ4RDdPRVUxZEJ1dkpjSlVKVFlxaklsM2VaemQ5UFBfZ25IQ1VYWFJMc0U?oc=5",
+          "published_at": "2026-12-17T18:58+08:00",
+          "source": "Google 新聞 / CMoney"
+        },
+        {
+          "title": "三大法人買賣超 – 外資買超(2454)聯發科、(3661)世芯-KY，投信買超(6669)緯穎、(3443)創意，法人合計買超129.5億元 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQLVlwSThjRW9VbXZDUGpoTEtuZDY2TllMWkdqa19PeUFSVXZ1RDBUTlctMUdlalluTTlmblZad2s0TFhxQV9tOGxJWklMTzNKWUZqVUh2QWg1OF9wRWpqdFA5aHRLdFRUN2ZrNFd0WlI1Z3ZXNGxaX0ZFNndPZExqSDFJSVBkLU1zM24xV3hmV2VUM28wcGNzQ0hMUWJLV3ZsNTRSMXp5RmE2c1JrajhOODQtd0dWV1JvQUlMVkxaRGR1V1VqaW1ZS3h5eTlOVDRKNzNGaE5FZzZERDhJa29seXYtRkhfTk1QTm8xQ2hGdEdKdHVJcjA1NDdIal9ZOTZCUWpHZ0RKWU9JNTJONzMxOVhNY1lFbG8wckhUcGtmdm9fY2F3RGw3S2d2c1ltSDdqR3ZEcFZBN2JvM2Q2S3JHb0xJT0d5anpOWVRMa1I5dF9aOU1ZVlF2VThQTnhhR2UwQ0pKbmpjQXFoMnU1MUZFWjhLUHhNUmtIeDZvX2U0V1pxMzdqdVU1akUzeEY1bTdGSll4cElvaTVrdmpJMVQwV1ppRWRjckNNR1o0QlEtVFQ0WmN3X3JhQ2RMSVExT2lhcEdkdENnSWE2TTJpcllsQWdlckVleEF0bzRpb0JxX1NtUnBTT2ZseEtlZ2RrWU5pWG1XWG9ZSEJaNzlkeHhoQlA5UmNSMURCdlFlTU9ITUVuZWVyNkg0VkhvOVVDbkMzdHJESDgzYnAyM3JGQURGdXR5ampnMUNfZTMxQjVDN2lOVWY0LXA1dTdn?oc=5",
+          "published_at": "2026-12-17T17:38+08:00",
+          "source": "Google 新聞 / 永豐金證券"
+        },
+        {
+          "title": "IC設計漲跌互見！「這檔」連4漲16.6%、聯發科續揚狂噴339億元 世芯卻翻黑下挫 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNc1RwVERyWlhLR25FbkhPZDFLLUJDdDdBZ0VUNFNkRTVTX25ocUxiR2NHVzc3RVFzNm5YNUNaVjNTT2dleGpJN3pDampwRk1VQmdPNW50RXdsbG94Q3BIZy0zSm0tVGJZdENQeHVpTjAyUE9oeklNTEROeU1aT2dKVmkzZHgteXYzX25BZG82U2xNXzlVNmx1YXdTcDRuWTdWQ2tRYklfZEk0bmZIeHplYUJ6MVIxczhWbjJORU91NWRxYXpUSDAzdjNxZGxLeEhyeWtYSUtVODAtWXlVYmJtZ3lEUGROTEwzRjFHdEdBZkpQSGE2eWZjZ2ptbnl6cXhDQmJ2ZTBiMmFZSE02Vi1NazFMRXhXNmZrUm1qLThrNjZpYzd4b0J6bzkwejYxWGhHWk5OcE1STXh5WkVmZW1ZbUs0MzBuSnRFVTFCeC1Sc0o?oc=5",
+          "published_at": "2026-12-17T16:20+08:00",
           "source": "Google 新聞 / Yahoo股市"
         },
         {
-          "title": "快訊／台股開盤「重挫近千點」失守36K 聯發科跌幅3.28% - LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPY0I3TkFWdWJtVzJvSWJvMHN0dWNGdWFnV04zUkQxLW8yRjBETkFhVWp4a2NpQUotdXFMbG9UNWVaRUdKNXQxbS1lZ3BmNGNVWXlnMERfdk9WNWM2dF9IR2hhQk9IR0ZqWVVpZTVDdWhOTHBFcGRtaUliWWFaa1ItNFJkcmRRd0wweTJTLV93VWh6VXBqcE9pRFJva2RnQWNSREp1UWhnS2YtY2FXeFhoSWRQcFE0aDFOSXpZUFdUSkd6ckpGYTJ5VVc0Vmdnd2xZOC1MY3hPZHRXYWF1aTFtY1NlbDU1ZzdLNGsxYUZsMUR2MEkxUW95U0ZxQ1MxeG5mUG5jMTN3YXNqa1Z2WlhkYkVWcWNXOFlOZUdEQUJHaVFXYlRwM2R5bnpwYw?oc=5",
-          "published_at": "2026-12-16T09:12+08:00",
-          "source": "Google 新聞 / LIFE 生活網"
-        },
-        {
-          "title": "《證交所》今日單一證券鉅額成交股票：南亞、台積電、聯發科 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTE4TXEtTy1Pb3R6REhIUTQ4QjFOMjhzYkRydHFaZ3BFUldPSlVzZFlPeFMwd2N1eUFRa3NRUTNlZG1BMm4yeWUtMF8wQktUck9vYTg2VFBWeUxqQXlZTDBMNVp5TU9zbFNZbFRWZ2Q1RzBpejhKNTBXZDdSaXZFQndJbjBlTnVH?oc=5",
-          "published_at": "2026-12-15T17:08+08:00",
-          "source": "Google 新聞 / 富聯網"
-        },
-        {
-          "title": "主動 ETF 00981A：五天第四次減聯發科- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNlBKdnRyOWZDd2ZYT1o0LTlPZVRGSDdRUDVrZ2EzM0U5akxRY2RjNWFwZVdlRHlicmhmbmFQeEJFR1lYcm9PUFBPY0NrMVFoRXoxRTVMV2M?oc=5",
-          "published_at": "2026-12-15T14:10+08:00",
-          "source": "Google 新聞 / CMoney"
+          "title": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股 聯發科喊5500元、2檔營收暴增逾174％ - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNcWZTT0JVZlhXSVlsVnJjT1RtNWZBSmRMamZHVk5jQ21HOEdBR1ZpVEszbGRJLTVDdEFSZ1JPZlk4aFd6QXN0WFBENDFHeXhibVhnOVg5amhRS1RMSU1hcjJ1VEtQQm5HUEpKYUt2M2RTMnhTalZDMUxGeElkaFVpUWtTQTFuYzRBQ0lqRVhFVTNYdWU0Y2Q2LWpmNkRsQkRmRGFhNG53VHB1T1RVaXYwbElIdXVPTlF5Q2dEcWVnYTlmcjBYSDFyV3VtMmJxY0JvZ1BHbW1xOHlfMEc1a1V1NzFmUS0wOEYzUU5Pb2V3OEh3U2paeWlCMjhBYmN2ZE1qVzJULXBqQmpZcDlhZ01sWXQwWjVFWTBWQTVUQTltUzRLM1ZQY3ZOWnhocHgwV2ZEQURST2xBNjJ3QmswSkd1UGxUOGMzRU1xRWdxVGJHaFh0Slh3T3ZUZVNJYmNxQ0dIV05nNWtueE5OVE10VzR3am9Ia0tZd25ic24zQzdGNlhLZw?oc=5",
+          "published_at": "2026-12-17T06:50+08:00",
+          "source": "Google 新聞 / Yahoo股市"
         }
       ],
       "official_announcements": [
@@ -2481,24 +2481,24 @@
         "reason": "本次新增研究名單；雖已有官方季度獲利與產品定位資料，估值、行情動能及風險分項尚未按週評方法完整核實，因此不填推測分數。",
         "next_week_watch": "核實前瞻估值、近 5／20／60 日動能、法人趨勢及液冷產品出貨。"
       },
-      "open_price": 4745.0,
-      "high_price": 5160.0,
-      "low_price": 4340.0,
-      "last_price": 5005.0,
-      "prev_close": 4800.0,
-      "change": 205.0,
-      "change_pct": 4.27,
-      "volume": 2634,
+      "open_price": 5260.0,
+      "high_price": 5505.0,
+      "low_price": 5210.0,
+      "last_price": 5505.0,
+      "prev_close": 5005.0,
+      "change": 500.0,
+      "change_pct": 9.99,
+      "volume": 1937,
       "quote_source": "Shioaji Snapshot",
-      "quote_time": "2026-12-17T01:27:34+08:00",
+      "quote_time": "2026-12-17T21:36:31+08:00",
       "gross_margin": "46.96% (2026Q3)",
       "net_margin": "30.04% (2026Q3)",
       "roe": "32.7% (年初累計年化, 2026Q3)",
       "eps_single": "15.80 元 (2026Q2)",
       "earnings_date": "2026Q2 已公告；下一次財報/法說日待公司公告",
       "event_status": "unknown",
-      "event_checked_at": "2026-12-16T17:27:38",
-      "fundamental_as_of": "2026-12-16",
+      "event_checked_at": "2026-12-17T13:36:34",
+      "fundamental_as_of": "2026-12-17",
       "fundamental_updated_at": "2026-09-07 14:04:00",
       "latest_monthly_revenue": "2026-11 營收 3,470 百萬元；月增 +12.90%；年增 +103.93%",
       "latest_quarter": {
@@ -2535,7 +2535,7 @@
           "eps": "45.03 元"
         }
       ],
-      "market_snapshot": "2026-12-16 收盤/最新 NT$5,005.00，日變動 +4.27%；行情時間 2026-12-17T01:27:34+08:00。",
+      "market_snapshot": "2026-12-17 收盤/最新 NT$5,505.00，日變動 +9.99%；行情時間 2026-12-17T21:36:31+08:00。",
       "valuation": "TTM 本益比暫不計算：目前資料未提供四季均可比、已核實的單季 EPS；不以單季或年初累計 EPS 年化/代替。待四季口徑補齊後自動重算。",
       "market_factors": "正向：AI/HPC 功耗密度、液冷滲透與高階封裝熱管理需求。反向：客戶/平台集中、驗證和量產時程、金屬原料價格、擴產折舊及短期成長率回落。",
       "risk_factors": [
@@ -2573,17 +2573,17 @@
         }
       ],
       "institutional_flow": {
-        "foreign_net": "-569 张",
-        "trust_net": "+236 张",
-        "dealer_net": "+101 张",
-        "total_net": "-231 张",
-        "date": "2026-12-16",
-        "summary": "[2026-12-16 官方结算] 投信内资买超 (+236 张) 逢低承接，外资高档调节 (-569 张)。"
+        "foreign_net": "-306 张",
+        "trust_net": "+267 张",
+        "dealer_net": "-7 张",
+        "total_net": "-45 张",
+        "date": "2026-12-17",
+        "summary": "[2026-12-17 官方结算] 投信内资买超 (+267 张) 逢低承接，外资高档调节 (-306 张)。"
       },
       "capital_inflow": {
-        "large_order_ratio": "法人净卖超 231 张 (占量 8.8%)",
+        "large_order_ratio": "法人净卖超 45 张 (占量 2.3%)",
         "margin_balance": "融券低位、融资稳定 (交易所官方结算)",
-        "capital_status": "[2026-12-16 筹码] 主力机构呈净卖出 (-231 张)，散户承接，筹码短期发散。"
+        "capital_status": "[2026-12-17 筹码] 主力机构呈净卖出 (-45 张)，散户承接，筹码短期发散。"
       },
       "price_analytics": {
         "ma20_bias": "待計算；本次未完成歷史行情複核",
@@ -2595,15 +2595,21 @@
       "take_profit": "依獲利與估值重新評估",
       "target_price": "不預設固定目標",
       "stop_loss": "依獲利趨勢與個人風險承受度管理",
-      "research_source_as_of": "行情 2026-12-16；月營收 2026-11；財報 2026Q3",
+      "research_source_as_of": "行情 2026-12-17；月營收 2026-11；財報 2026Q3",
       "research_checked_at": "2026-09-23",
       "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
       "company_news": [
         {
-          "title": "健策 | 3653.TW 股價走勢與即時報價 - BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Rdk96ekxJSkFMQmQzV1NtMnFsejZkY2w1OVcxSVJlODRBT2M4Rm1fMXlWMndRX1ZLZVF5dUlNb05tOXlPZzJHRFNyY2ZldU5VM0g4bA?oc=5",
-          "published_at": "2026-12-15T03:52+08:00",
-          "source": "Google 新聞 / BigGo 財經"
+          "title": "健策(3653) 個股概覽 | 個股 - 股市 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2WG82dDc0UXEzaDl4ODhSVXJ4SFlQME91c0Y5a1RKc3VNeXBFRk9XRGo4T29CUGJndE1zcWVFQURUc29ySExTVGhBcjI1cWZleFBn?oc=5",
+          "published_at": "2026-12-17T17:45+08:00",
+          "source": "Google 新聞 / CMoney"
+        },
+        {
+          "title": "【12:43 即時新聞】健策(3653)亮燈漲停，高價股族群買盤聚焦 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWVtRFJnOWVUNmhOUGc1RmdsRG1KVWdJWHVmUklVV042WmhIRDBQaU1iVl9hVlM5X1BDZEtfWlRXWWhCUTBONlpzQlpIZWE1RXN0QzVkUjZ6LTU0eFJtVjhyMGFNdmhLWk9mQ0g1eEE1d0Nzc3ZFNGRxQmZrY0FoeC1YZVA2emVZNXU2SWxB?oc=5",
+          "published_at": "2026-12-17T12:43+08:00",
+          "source": "Google 新聞 / CMoney投資網誌"
         },
         {
           "title": "散熱大廠健策驚傳資安事件！股價一度跌停 公司急發重訊 - Yahoo新聞",
@@ -2622,12 +2628,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxQcGVodG14R2VpWm5DMFE4SEprSHphaFFzd0ZYSlFYY3pLd0w3TlZKWDI2TGh5OVNIMXc0NXJSLUdmZUhBVUVlTVg0cVo2YlFSdVRNNFRMTUttY09SMVQzT1hhS1hJR3pwZVZMT0FGeTJGM2tra3FLVUg0NVdIaUZYb0xwU2pPN3ltcDV2VlFjU0NWMWc3SDYwTUJNWjRXV0lXWmpEWVYtaUtjS0toZ1dZRC1pNHkzdkJkT0FOQjg1TGhzTFUwY0R6VzBQWC1GTGdfc1NROUV5VUJMSDAwaDNjcnV4XzhxMHdEMHBNQzBHU1VZYmo3bmFnd2hmV1QxallXUndVdkYzVElwREJreDNSUml6T3BjZnRxcVc5bDZmckx0RDF0bGx2NmM4di1SdnNzVE9uWVJjZ1dVSnpQSjA5WWJXR2o5TTFLaEtlY3B1SW0tbzJ1S3k2d29SYk91NTBmN2c2NmRqT21OaDFKX28yeGVxQXNPbUh0OEFsSGJWR09mQVBsa296M0EyNXpMdUo5QVo3c25rcDVXTHBTU2pVbl9oUnVqYm9ySERVbjR6bXJMbHFxejVWRWlYY1ZtS05rc3N0Q1h4Q042N2Utb3dHdk1SWEJLcTFwbTRpbWZIcThYYzZWMWk3WE50SU10YUNTTURRQjFYZEZhLXh0TnhXejd4aWV1UjdGRTl0SzhONkV2M3o3T0hkME1WRXJZUm9TbGtuZXZmbzlmbFJMUmhLY2pGeDcwelJnU05idDRDZFZWdw?oc=5",
           "published_at": "2026-12-10T16:18+08:00",
           "source": "Google 新聞 / 永豐金證券"
-        },
-        {
-          "title": "【13:24 即時新聞】健策(3653)股價走強，AI散熱題材續成盤中焦點 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWZCRnBYRmp0RW1QWjZGeDRvY0NtZE5iVW0zZXYwREdueDFHN2xLeHRFYlFkQzlnc256QnNpRHpyOUNvZXhmRzBBblV2WFBoMFJCXzVoRVg1RUFSRTdnUUZpZWNnVGJJOXZtM01CMG12eXN2U1JveFd2REtXNEhSYjBsVVZmRmo2WVZtVENR?oc=5",
-          "published_at": "2026-12-08T16:00+08:00",
-          "source": "Google 新聞 / CMoney投資網誌"
         }
       ],
       "official_announcements": [
@@ -2671,48 +2671,48 @@
   ],
   "quote_status": {
     "status": "ok",
-    "updated_at": "2026-12-17 01:27:36",
-    "as_of": "2026-12-16",
+    "updated_at": "2026-12-17 21:36:32",
+    "as_of": "2026-12-17",
     "quote_count": 11,
     "source": "Shioaji Snapshot (primary) + TWSE MIS cross-check"
   },
   "institutional_status": {
     "status": "ok",
-    "date": "2026-12-16",
-    "retrieved_at": "2026-12-16T17:27:38",
+    "date": "2026-12-17",
+    "retrieved_at": "2026-12-17T13:36:34",
     "flow_count": 11,
-    "as_of": "2026-12-16"
+    "as_of": "2026-12-17"
   },
   "research_next_review_at": "2026-12-17 15:00 Asia/Taipei",
   "content_sources": {
     "fundamentals": {
       "status": "ok",
-      "checked_at": "2026-12-17T01:27:44+08:00"
+      "checked_at": "2026-12-17T21:36:42+08:00"
     },
     "announcements": {
       "status": "ok",
-      "checked_at": "2026-12-17T01:27:44+08:00",
-      "latest_matched_at": "2026-12-15",
-      "latest_published_at": "2026-12-15",
-      "row_count": 149,
-      "matched_count": 6,
+      "checked_at": "2026-12-17T21:36:42+08:00",
+      "latest_matched_at": "2026-12-16",
+      "latest_published_at": "2026-12-16",
+      "row_count": 171,
+      "matched_count": 8,
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
     },
     "market": {
       "status": "ok",
-      "checked_at": "2026-12-17T01:27:44+08:00",
-      "latest_published_at": "2026-12-16T23:59+08:00",
+      "checked_at": "2026-12-17T21:36:42+08:00",
+      "latest_published_at": "2026-12-17T19:02+08:00",
       "source": "https://feeds.feedburner.com/rsscna/finance"
     },
     "industry": {
       "status": "ok",
-      "checked_at": "2026-12-17T01:27:44+08:00",
-      "latest_published_at": "2026-12-16T18:47+08:00",
+      "checked_at": "2026-12-17T21:36:42+08:00",
+      "latest_published_at": "2026-12-17T13:47+08:00",
       "source": "https://feeds.feedburner.com/rsscna/technology"
     },
     "company_news": {
       "status": "ok",
-      "checked_at": "2026-12-17T01:27:44+08:00",
+      "checked_at": "2026-12-17T21:36:42+08:00",
       "successful_stocks": 11,
       "expected_stocks": 11,
       "missing_codes": []
@@ -2721,79 +2721,115 @@
   "news_feeds": {
     "market": [
       {
-        "title": "美光、蘋果擴大合作 簽2800億元美製記憶體晶片協議",
-        "url": "https://www.cna.com.tw/news/aopl/202612160375.aspx",
-        "published_at": "2026-12-16T23:59+08:00",
+        "title": "國銀對中小企業放款前10月增額7307億 寫同期新高",
+        "url": "https://www.cna.com.tw/news/afe/202612170311.aspx",
+        "published_at": "2026-12-17T19:02+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令",
-        "url": "https://www.cna.com.tw/news/afe/202612160373.aspx",
-        "published_at": "2026-12-16T23:05+08:00",
+        "title": "證交所再度放寬注意暨處置規定 新制12/18起實施",
+        "url": "https://www.cna.com.tw/news/afe/202612170310.aspx",
+        "published_at": "2026-12-17T18:59+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "AI類股反彈回升 美國股市開盤走揚",
-        "url": "https://www.cna.com.tw/news/afe/202612160372.aspx",
-        "published_at": "2026-12-16T23:02+08:00",
+        "title": "貝森特：輝達H200是美國銷中最先進晶片 未來門檻將提高",
+        "url": "https://www.cna.com.tw/news/aopl/202612170306.aspx",
+        "published_at": "2026-12-17T18:49+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "中信金併安泰銀 高麗雪：併購買到時間、快速擴張分行",
-        "url": "https://www.cna.com.tw/news/afe/202612160369.aspx",
-        "published_at": "2026-12-16T22:38+08:00",
+        "title": "核安會：海域監測樣品無輻射異常 魚體檢測小於最低可測值",
+        "url": "https://www.cna.com.tw/news/afe/202612170305.aspx",
+        "published_at": "2026-12-17T18:48+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "國安基金：提高基金規模確有必要 建議增至1兆元",
-        "url": "https://www.cna.com.tw/news/afe/202612160368.aspx",
-        "published_at": "2026-12-16T22:33+08:00",
+        "title": "美管制晶背供電 經部將反映產業需求、爭取更便利措施",
+        "url": "https://www.cna.com.tw/news/afe/202612170302.aspx",
+        "published_at": "2026-12-17T18:44+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "美國11月零售銷售基本持平 符合市場預期",
-        "url": "https://www.cna.com.tw/news/aopl/202612160366.aspx",
-        "published_at": "2026-12-16T22:26+08:00",
+        "title": "股災及暖冬效應 吳昕陽：第4季面臨挑戰壓力",
+        "url": "https://www.cna.com.tw/news/afe/202612170301.aspx",
+        "published_at": "2026-12-17T18:40+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "中信金併安泰銀 銀行合併基礎資產規模躍國銀第一",
-        "url": "https://www.cna.com.tw/news/afe/202612160361.aspx",
-        "published_at": "2026-12-16T22:05+08:00",
+        "title": "和椿：半導體次系統接單看佳 明年規劃擴產",
+        "url": "https://www.cna.com.tw/news/afe/202612170300.aspx",
+        "published_at": "2026-12-17T18:36+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "今彩539第115303期 頭獎1注中獎",
-        "url": "https://www.cna.com.tw/news/ahel/202612160360.aspx",
-        "published_at": "2026-12-16T22:04+08:00",
+        "title": "BTS新加坡開唱帶動經濟效應 魚尾獅亮紅燈應援",
+        "url": "https://www.cna.com.tw/news/aopl/202612170296.aspx",
+        "published_at": "2026-12-17T18:33+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "跨入AI賽道 台鋼謝裕民：全力前進拚彎道超車",
-        "url": "https://www.cna.com.tw/news/afe/202612160359.aspx",
-        "published_at": "2026-12-16T21:51+08:00",
+        "title": "連賢明：台灣明年經濟有「3率」變數 AI續熱與否看資本支出",
+        "url": "https://www.cna.com.tw/news/afe/202612170294.aspx",
+        "published_at": "2026-12-17T18:32+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "台鋼跨AI光通訊市場看好主權AI 新產線2028年放量",
-        "url": "https://www.cna.com.tw/news/afe/202612160358.aspx",
-        "published_at": "2026-12-16T21:51+08:00",
+        "title": "股匯不同調 台股漲1400點新台幣收33.12元逾3週新低",
+        "url": "https://www.cna.com.tw/news/afe/202612170291.aspx",
+        "published_at": "2026-12-17T18:26+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "中信金併安泰銀 金管會：非傳統架構收件後依法審查",
-        "url": "https://www.cna.com.tw/news/afe/202612160355.aspx",
-        "published_at": "2026-12-16T21:15+08:00",
+        "title": "國稅局：營利事業財產被法拍 應計算所得課稅",
+        "url": "https://www.cna.com.tw/news/afe/202612170289.aspx",
+        "published_at": "2026-12-17T18:22+08:00",
         "source": "中央社財經"
       },
       {
-        "title": "安泰銀行工會提4訴求 員工安置未協商完成不得送件",
-        "url": "https://www.cna.com.tw/news/afe/202612160351.aspx",
-        "published_at": "2026-12-16T20:55+08:00",
+        "title": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+        "url": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+        "published_at": "2026-12-17T18:15+08:00",
         "source": "中央社財經"
       }
     ],
     "industry": [
+      {
+        "title": "台積電、三星電子齊加碼德州 打造美國半導體製造重鎮",
+        "url": "https://www.cna.com.tw/news/ait/202612170139.aspx",
+        "published_at": "2026-12-17T13:47+08:00",
+        "source": "中央社科技"
+      },
+      {
+        "title": "傳SpaceX聯手博通研發AI晶片 馬斯克否認",
+        "url": "https://www.cna.com.tw/news/ait/202612170090.aspx",
+        "published_at": "2026-12-17T11:43+08:00",
+        "source": "中央社科技"
+      },
+      {
+        "title": "清大攜國際團隊 「超高速攝影機」捕捉分子變化",
+        "url": "https://www.cna.com.tw/news/ait/202612170068.aspx",
+        "published_at": "2026-12-17T11:11+08:00",
+        "source": "中央社科技"
+      },
+      {
+        "title": "川普擴大AI監管合作 亞馬遜、微軟將簽署白宮協議",
+        "url": "https://www.cna.com.tw/news/ait/202612170040.aspx",
+        "published_at": "2026-12-17T09:40+08:00",
+        "source": "中央社科技"
+      },
+      {
+        "title": "路透：SpaceX攜博通研發AI晶片 擬委託台積電代工",
+        "url": "https://www.cna.com.tw/news/ait/202612170026.aspx",
+        "published_at": "2026-12-17T08:31+08:00",
+        "source": "中央社科技"
+      },
+      {
+        "title": "造林碳權提前交貨 巴西新創Mombak逆勢拓展客源",
+        "url": "https://www.cna.com.tw/news/ait/202612170009.aspx",
+        "published_at": "2026-12-17T03:43+08:00",
+        "source": "中央社科技"
+      },
       {
         "title": "鴻海擴充在台算力 亞灣超算砸273億取得設備",
         "url": "https://www.cna.com.tw/news/afe/202612160312.aspx",
@@ -2829,49 +2865,13 @@
         "url": "https://www.cna.com.tw/news/ait/202612150098.aspx",
         "published_at": "2026-12-15T12:02+08:00",
         "source": "中央社科技"
-      },
-      {
-        "title": "Google升級Gemini Live 變身代理人邊聊邊辦事",
-        "url": "https://www.cna.com.tw/news/ait/202612150094.aspx",
-        "published_at": "2026-12-15T11:53+08:00",
-        "source": "中央社科技"
-      },
-      {
-        "title": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲",
-        "url": "https://www.cna.com.tw/news/ait/202612150076.aspx",
-        "published_at": "2026-12-15T11:25+08:00",
-        "source": "中央社科技"
-      },
-      {
-        "title": "福斯德勒斯登廠轉型晶片設計中心 布局智慧駕駛",
-        "url": "https://www.cna.com.tw/news/ait/202612150027.aspx",
-        "published_at": "2026-12-15T08:57+08:00",
-        "source": "中央社科技"
-      },
-      {
-        "title": "蘋果推27.3版軟體更新 Siri AI支援繁體中文更個人化",
-        "url": "https://www.cna.com.tw/news/ait/202612150026.aspx",
-        "published_at": "2026-12-15T08:46+08:00",
-        "source": "中央社科技"
-      },
-      {
-        "title": "IG與臉書一度當機 Meta致歉：技術問題已修復",
-        "url": "https://www.cna.com.tw/news/ait/202612140243.aspx",
-        "published_at": "2026-12-14T19:11+08:00",
-        "source": "中央社科技"
-      },
-      {
-        "title": "AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性",
-        "url": "https://www.cna.com.tw/news/aopl/202612140241.aspx",
-        "published_at": "2026-12-14T19:08+08:00",
-        "source": "中央社科技"
       }
     ]
   },
-  "content_checked_at": "2026-12-17T01:27:44+08:00",
+  "content_checked_at": "2026-12-17T21:36:42+08:00",
   "quote_sync_status": {
     "status": "ok",
-    "checked_at": "2026-12-17T01:27:44+08:00"
+    "checked_at": "2026-12-17T21:36:42+08:00"
   },
-  "collection_completed_at": "2026-12-17T01:27:53+08:00"
+  "collection_completed_at": "2026-12-17T21:36:53+08:00"
 }
